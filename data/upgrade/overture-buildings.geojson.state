@@ -1,0 +1,14 @@
+{
+  "last_release": "2026-11-18.0",
+  "last_run": "2026-12-02T07:32:25.845942+00:00",
+  "theme": "buildings",
+  "type": "building",
+  "bbox": {
+    "xmin": 113.337,
+    "ymin": 23.152,
+    "xmax": 113.37,
+    "ymax": 23.169
+  },
+  "backend": "geojson",
+  "output": "C:\\Users\\29837\\Documents\\Codex\\2026-12-02\\sc-au-3d-campus-1-2\\work\\campus-site\\data\\upgrade\\overture-buildings.geojson"
+}

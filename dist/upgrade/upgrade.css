@@ -1,0 +1,7 @@
+/* Added only for the new version. Original UI files remain unchanged. */
+.dialog-footer{flex-wrap:wrap}.dialog-footer a{white-space:nowrap}
+@media(max-width:760px){
+ .cesium-viewer-bottom{max-width:calc(100% - 24px)!important;right:12px!important;bottom:6px!important;line-height:1.5!important}
+ .cesium-widget-credits,.cesium-credit-textContainer{font-size:8px!important;white-space:normal!important}
+ .bottom-caption{bottom:65px!important}.control-panel{bottom:91px!important}.model-status{bottom:90px!important}
+}

@@ -1,0 +1,26 @@
+{
+  "snapshot": "2026-12-02",
+  "boundary_polygons": 3,
+  "all_acquired_campus_footprints_modeled": true,
+  "height_source_counts_sum": true,
+  "footprint_geometries_valid": true,
+  "all_footprints_intersect_campus": true,
+  "all_coordinates_geographic": true,
+  "source_building_objects_accounted_for": true,
+  "model_failures": 0,
+  "geometry_issues": 0,
+  "dem_voids": 0,
+  "review_grid_cells": [
+    "08-07",
+    "11-07",
+    "12-05",
+    "13-07"
+  ],
+  "limitations": [
+    "True campus boundary geometric coverage unknown",
+    "True building coverage unknown",
+    "OSM heights unverified",
+    "30 m DEM cannot represent survey-grade terrain",
+    "Browser checks are emulated mobile, not real phone hardware"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "map2model": {
+    "repository": "https://github.com/lxie-leo/map2model",
+    "commit": "97458a08f324417b980c1f31f8592d75be44735d",
+    "commit_date": "2026-09-28T17:29:48+08:00",
+    "license": "AGPL-3.0-or-later",
+    "inspected_branch": "main"
+  },
+  "OSM2World": {
+    "repository": "https://github.com/tordanik/OSM2World",
+    "commit": "8a1c17e6a25f5238ca532c9460f69401151b4fd7",
+    "commit_date": "2026-11-17T17:07:51+01:00",
+    "license": "MIT",
+    "inspected_branch": "master"
+  },
+  "BlenderGIS": {
+    "repository": "https://github.com/domlysz/BlenderGIS",
+    "commit": "2add45ffec547f419cc77563a7fe976fd6c8f0c4",
+    "commit_date": "2025-12-20T19:00:37+01:00",
+    "license": "GPL-3.0-or-later",
+    "inspected_branch": "master"
+  },
+  "blosm": {
+    "repository": "https://github.com/vvoovv/blosm",
+    "commit": "07d6963ca81790465167fa07c2f0afe53e0b7550",
+    "commit_date": "2026-11-27T20:36:06+01:00",
+    "license": "GPL-3.0-or-later",
+    "inspected_branch": "release"
+  },
+  "cesium": {
+    "repository": "https://github.com/CesiumGS/cesium",
+    "commit": "8c60ed312a1935a2fc6e22b6dcd1d6449bb8916c",
+    "commit_date": "2026-12-01T16:49:55-05:00",
+    "license": "Apache-2.0",
+    "inspected_branch": "main"
+  }
+}

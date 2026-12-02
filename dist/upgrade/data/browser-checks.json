@@ -1,0 +1,1566 @@
+{
+  "desktop": {
+    "ready": true,
+    "errors": [],
+    "loadedLayers": [
+      "buildings",
+      "terrain",
+      "roads",
+      "water",
+      "green",
+      "sports",
+      "public",
+      "trees",
+      "boundary"
+    ],
+    "mode": "oblique",
+    "tileLoads": [
+      {
+        "layer": "buildings",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/buildings/4-0-far.glb"
+      },
+      {
+        "layer": "buildings",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/buildings/0-2-far.glb"
+      },
+      {
+        "layer": "buildings",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/buildings/5-3-far.glb"
+      },
+      {
+        "layer": "buildings",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/buildings/6-2-far.glb"
+      },
+      {
+        "layer": "buildings",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/buildings/2-3-far.glb"
+      },
+      {
+        "layer": "buildings",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/buildings/1-2-far.glb"
+      },
+      {
+        "layer": "buildings",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/buildings/0-1-far.glb"
+      },
+      {
+        "layer": "buildings",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/buildings/2-2-far.glb"
+      },
+      {
+        "layer": "buildings",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/buildings/5-0-far.glb"
+      },
+      {
+        "layer": "buildings",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/buildings/1-0-far.glb"
+      },
+      {
+        "layer": "buildings",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/buildings/3-0-far.glb"
+      },
+      {
+        "layer": "buildings",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/buildings/4-1-far.glb"
+      },
+      {
+        "layer": "buildings",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/buildings/2-1-far.glb"
+      },
+      {
+        "layer": "buildings",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/buildings/5-1-far.glb"
+      },
+      {
+        "layer": "buildings",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/buildings/3-2-far.glb"
+      },
+      {
+        "layer": "buildings",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/buildings/4-2-far.glb"
+      },
+      {
+        "layer": "buildings",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/buildings/2-0-far.glb"
+      },
+      {
+        "layer": "buildings",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/buildings/3-1-far.glb"
+      },
+      {
+        "layer": "buildings",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/buildings/1-3-far.glb"
+      },
+      {
+        "layer": "buildings",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/buildings/5-2-far.glb"
+      },
+      {
+        "layer": "buildings",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/buildings/1-1-far.glb"
+      },
+      {
+        "layer": "terrain",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/terrain/4-0-near.glb"
+      },
+      {
+        "layer": "terrain",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/terrain/5-0-near.glb"
+      },
+      {
+        "layer": "terrain",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/terrain/3-0-near.glb"
+      },
+      {
+        "layer": "terrain",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/terrain/1-1-near.glb"
+      },
+      {
+        "layer": "terrain",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/terrain/2-0-near.glb"
+      },
+      {
+        "layer": "terrain",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/terrain/5-1-near.glb"
+      },
+      {
+        "layer": "terrain",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/terrain/3-2-near.glb"
+      },
+      {
+        "layer": "terrain",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/terrain/4-2-near.glb"
+      },
+      {
+        "layer": "terrain",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/terrain/5-2-near.glb"
+      },
+      {
+        "layer": "terrain",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/terrain/1-0-near.glb"
+      },
+      {
+        "layer": "terrain",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/terrain/2-2-near.glb"
+      },
+      {
+        "layer": "terrain",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/terrain/0-2-near.glb"
+      },
+      {
+        "layer": "terrain",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/terrain/3-1-near.glb"
+      },
+      {
+        "layer": "terrain",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/terrain/1-2-near.glb"
+      },
+      {
+        "layer": "terrain",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/terrain/4-3-near.glb"
+      },
+      {
+        "layer": "terrain",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/terrain/5-3-near.glb"
+      },
+      {
+        "layer": "terrain",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/terrain/0-1-near.glb"
+      },
+      {
+        "layer": "terrain",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/terrain/2-3-near.glb"
+      },
+      {
+        "layer": "terrain",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/terrain/1-3-near.glb"
+      },
+      {
+        "layer": "terrain",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/terrain/4-1-near.glb"
+      },
+      {
+        "layer": "roads",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/roads/3-0-near.glb"
+      },
+      {
+        "layer": "roads",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/roads/2-0-near.glb"
+      },
+      {
+        "layer": "roads",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/roads/3-1-near.glb"
+      },
+      {
+        "layer": "roads",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/roads/2-1-near.glb"
+      },
+      {
+        "layer": "roads",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/roads/1-0-near.glb"
+      },
+      {
+        "layer": "roads",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/roads/5-0-near.glb"
+      },
+      {
+        "layer": "roads",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/roads/1-1-near.glb"
+      },
+      {
+        "layer": "terrain",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/terrain/2-1-near.glb"
+      },
+      {
+        "layer": "roads",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/roads/4-2-near.glb"
+      },
+      {
+        "layer": "roads",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/roads/2-2-near.glb"
+      },
+      {
+        "layer": "roads",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/roads/3-2-near.glb"
+      },
+      {
+        "layer": "roads",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/roads/5-2-near.glb"
+      },
+      {
+        "layer": "roads",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/roads/0-1-near.glb"
+      },
+      {
+        "layer": "roads",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/roads/4-1-near.glb"
+      },
+      {
+        "layer": "roads",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/roads/1-2-near.glb"
+      },
+      {
+        "layer": "terrain",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/terrain/6-2-near.glb"
+      },
+      {
+        "layer": "roads",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/roads/2-3-near.glb"
+      },
+      {
+        "layer": "roads",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/roads/1-3-near.glb"
+      },
+      {
+        "layer": "roads",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/roads/5-3-near.glb"
+      },
+      {
+        "layer": "water",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/water/4-0-near.glb"
+      },
+      {
+        "layer": "water",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/water/2-0-near.glb"
+      },
+      {
+        "layer": "water",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/water/2-1-near.glb"
+      },
+      {
+        "layer": "water",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/water/1-1-near.glb"
+      },
+      {
+        "layer": "roads",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/roads/4-0-near.glb"
+      },
+      {
+        "layer": "water",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/water/5-2-near.glb"
+      },
+      {
+        "layer": "water",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/water/4-2-near.glb"
+      },
+      {
+        "layer": "water",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/water/1-2-near.glb"
+      },
+      {
+        "layer": "water",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/water/0-1-near.glb"
+      },
+      {
+        "layer": "water",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/water/0-2-near.glb"
+      },
+      {
+        "layer": "water",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/water/3-2-near.glb"
+      },
+      {
+        "layer": "green",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/green/4-0-near.glb"
+      },
+      {
+        "layer": "roads",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/roads/5-1-near.glb"
+      },
+      {
+        "layer": "green",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/green/2-0-near.glb"
+      },
+      {
+        "layer": "green",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/green/4-1-near.glb"
+      },
+      {
+        "layer": "green",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/green/3-1-near.glb"
+      },
+      {
+        "layer": "green",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/green/1-0-near.glb"
+      },
+      {
+        "layer": "green",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/green/2-1-near.glb"
+      },
+      {
+        "layer": "green",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/green/5-0-near.glb"
+      },
+      {
+        "layer": "green",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/green/1-1-near.glb"
+      },
+      {
+        "layer": "roads",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/roads/0-2-near.glb"
+      },
+      {
+        "layer": "green",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/green/5-2-near.glb"
+      },
+      {
+        "layer": "green",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/green/0-1-near.glb"
+      },
+      {
+        "layer": "sports",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/sports/3-0-near.glb"
+      },
+      {
+        "layer": "sports",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/sports/2-0-near.glb"
+      },
+      {
+        "layer": "sports",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/sports/4-0-near.glb"
+      },
+      {
+        "layer": "sports",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/sports/4-1-near.glb"
+      },
+      {
+        "layer": "sports",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/sports/5-1-near.glb"
+      },
+      {
+        "layer": "water",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/water/1-0-near.glb"
+      },
+      {
+        "layer": "sports",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/sports/1-1-near.glb"
+      },
+      {
+        "layer": "sports",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/sports/0-1-near.glb"
+      },
+      {
+        "layer": "sports",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/sports/3-2-near.glb"
+      },
+      {
+        "layer": "sports",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/sports/2-2-near.glb"
+      },
+      {
+        "layer": "sports",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/sports/1-2-near.glb"
+      },
+      {
+        "layer": "sports",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/sports/2-1-near.glb"
+      },
+      {
+        "layer": "sports",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/sports/0-2-near.glb"
+      },
+      {
+        "layer": "green",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/green/3-0-near.glb"
+      },
+      {
+        "layer": "public",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/public/2-0-near.glb"
+      },
+      {
+        "layer": "public",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/public/2-1-near.glb"
+      },
+      {
+        "layer": "public",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/public/4-2-near.glb"
+      },
+      {
+        "layer": "public",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/public/1-1-near.glb"
+      },
+      {
+        "layer": "public",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/public/4-0-near.glb"
+      },
+      {
+        "layer": "trees",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/trees/4-0-near.glb"
+      },
+      {
+        "layer": "trees",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/trees/3-0-near.glb"
+      },
+      {
+        "layer": "green",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/green/5-1-near.glb"
+      },
+      {
+        "layer": "trees",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/trees/1-0-near.glb"
+      },
+      {
+        "layer": "trees",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/trees/2-1-near.glb"
+      },
+      {
+        "layer": "trees",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/trees/1-1-near.glb"
+      },
+      {
+        "layer": "trees",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/trees/0-1-near.glb"
+      },
+      {
+        "layer": "trees",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/trees/3-1-near.glb"
+      },
+      {
+        "layer": "trees",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/trees/5-2-near.glb"
+      },
+      {
+        "layer": "trees",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/trees/1-2-near.glb"
+      },
+      {
+        "layer": "sports",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/sports/5-2-near.glb"
+      },
+      {
+        "layer": "boundary",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/boundary/5--1-near.glb"
+      },
+      {
+        "layer": "boundary",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/boundary/2-0-near.glb"
+      },
+      {
+        "layer": "boundary",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/boundary/4-1-near.glb"
+      },
+      {
+        "layer": "boundary",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/boundary/3-0-near.glb"
+      },
+      {
+        "layer": "boundary",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/boundary/3-1-near.glb"
+      },
+      {
+        "layer": "boundary",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/boundary/5-0-near.glb"
+      },
+      {
+        "layer": "boundary",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/boundary/1-0-near.glb"
+      },
+      {
+        "layer": "public",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/public/5-0-near.glb"
+      },
+      {
+        "layer": "boundary",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/boundary/4-2-near.glb"
+      },
+      {
+        "layer": "boundary",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/boundary/3-2-near.glb"
+      },
+      {
+        "layer": "boundary",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/boundary/5-2-near.glb"
+      },
+      {
+        "layer": "boundary",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/boundary/6-2-near.glb"
+      },
+      {
+        "layer": "boundary",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/boundary/0-1-near.glb"
+      },
+      {
+        "layer": "boundary",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/boundary/1-1-near.glb"
+      },
+      {
+        "layer": "boundary",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/boundary/1-2-near.glb"
+      },
+      {
+        "layer": "trees",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/trees/2-0-near.glb"
+      },
+      {
+        "layer": "boundary",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/boundary/5-3-near.glb"
+      },
+      {
+        "layer": "boundary",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/boundary/-1-1-near.glb"
+      },
+      {
+        "layer": "boundary",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/boundary/2-3-near.glb"
+      },
+      {
+        "layer": "boundary",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/boundary/2-2-near.glb"
+      },
+      {
+        "layer": "boundary",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/boundary/1-3-near.glb"
+      },
+      {
+        "layer": "boundary",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/boundary/4-3-near.glb"
+      },
+      {
+        "layer": "boundary",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/boundary/4-0-near.glb"
+      },
+      {
+        "layer": "buildings",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/buildings/2-1-near.glb"
+      },
+      {
+        "layer": "buildings",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/buildings/2-0-near.glb"
+      },
+      {
+        "layer": "buildings",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/buildings/3-1-near.glb"
+      },
+      {
+        "layer": "buildings",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/buildings/1-1-near.glb"
+      },
+      {
+        "layer": "buildings",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/buildings/3-0-near.glb"
+      },
+      {
+        "layer": "buildings",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/buildings/1-0-near.glb"
+      },
+      {
+        "layer": "boundary",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/boundary/5-1-near.glb"
+      },
+      {
+        "layer": "boundary",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/boundary/0-2-near.glb"
+      },
+      {
+        "layer": "buildings",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/buildings/4-0-near.glb"
+      },
+      {
+        "layer": "buildings",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/buildings/4-1-near.glb"
+      },
+      {
+        "layer": "buildings",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/buildings/5-1-near.glb"
+      },
+      {
+        "layer": "buildings",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/buildings/5-0-near.glb"
+      }
+    ],
+    "tileFailures": [],
+    "primitiveCount": 9,
+    "buildings": 669,
+    "triangles": 45370,
+    "tileStreaming": true,
+    "buildingCells": 21,
+    "selected": {
+      "buildings": [
+        "http://127.0.0.1:8765/upgrade/tiles/buildings/4-0-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/buildings/5-0-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/buildings/3-0-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/buildings/2-0-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/buildings/1-0-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/buildings/2-1-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/buildings/3-1-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/buildings/1-1-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/buildings/4-1-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/buildings/5-1-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/buildings/3-2-far.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/buildings/4-2-far.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/buildings/5-2-far.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/buildings/2-2-far.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/buildings/0-1-far.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/buildings/1-2-far.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/buildings/6-2-far.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/buildings/0-2-far.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/buildings/5-3-far.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/buildings/2-3-far.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/buildings/1-3-far.glb"
+      ],
+      "terrain": [
+        "http://127.0.0.1:8765/upgrade/tiles/terrain/4-0-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/terrain/5-0-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/terrain/3-0-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/terrain/2-0-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/terrain/3-1-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/terrain/4-1-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/terrain/2-1-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/terrain/1-0-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/terrain/5-1-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/terrain/1-1-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/terrain/4-2-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/terrain/3-2-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/terrain/5-2-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/terrain/2-2-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/terrain/6-2-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/terrain/0-1-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/terrain/1-2-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/terrain/0-2-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/terrain/4-3-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/terrain/5-3-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/terrain/2-3-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/terrain/1-3-near.glb"
+      ],
+      "roads": [
+        "http://127.0.0.1:8765/upgrade/tiles/roads/4-0-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/roads/5-0-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/roads/3-0-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/roads/2-0-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/roads/3-1-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/roads/2-1-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/roads/1-0-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/roads/1-1-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/roads/5-1-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/roads/4-1-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/roads/4-2-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/roads/3-2-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/roads/5-2-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/roads/2-2-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/roads/0-1-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/roads/1-2-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/roads/0-2-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/roads/5-3-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/roads/2-3-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/roads/1-3-near.glb"
+      ],
+      "water": [
+        "http://127.0.0.1:8765/upgrade/tiles/water/4-0-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/water/2-0-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/water/2-1-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/water/1-1-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/water/1-0-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/water/3-2-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/water/5-2-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/water/4-2-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/water/1-2-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/water/0-2-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/water/0-1-near.glb"
+      ],
+      "green": [
+        "http://127.0.0.1:8765/upgrade/tiles/green/4-0-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/green/3-0-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/green/5-0-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/green/2-0-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/green/3-1-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/green/1-0-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/green/4-1-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/green/2-1-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/green/1-1-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/green/5-1-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/green/0-1-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/green/5-2-near.glb"
+      ],
+      "sports": [
+        "http://127.0.0.1:8765/upgrade/tiles/sports/3-0-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/sports/4-0-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/sports/2-0-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/sports/4-1-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/sports/5-1-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/sports/5-2-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/sports/2-1-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/sports/1-1-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/sports/3-2-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/sports/2-2-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/sports/0-1-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/sports/1-2-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/sports/0-2-near.glb"
+      ],
+      "public": [
+        "http://127.0.0.1:8765/upgrade/tiles/public/5-0-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/public/4-0-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/public/2-0-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/public/2-1-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/public/1-1-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/public/4-2-near.glb"
+      ],
+      "trees": [
+        "http://127.0.0.1:8765/upgrade/tiles/trees/4-0-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/trees/3-0-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/trees/2-0-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/trees/3-1-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/trees/1-0-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/trees/2-1-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/trees/1-1-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/trees/0-1-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/trees/5-2-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/trees/1-2-near.glb"
+      ],
+      "boundary": [
+        "http://127.0.0.1:8765/upgrade/tiles/boundary/4-0-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/boundary/5-0-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/boundary/5--1-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/boundary/3-0-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/boundary/2-0-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/boundary/4-1-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/boundary/3-1-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/boundary/1-0-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/boundary/5-1-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/boundary/1-1-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/boundary/4-2-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/boundary/3-2-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/boundary/5-2-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/boundary/6-2-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/boundary/0-1-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/boundary/1-2-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/boundary/0-2-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/boundary/4-3-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/boundary/5-3-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/boundary/2-2-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/boundary/2-3-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/boundary/-1-1-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/boundary/1-3-near.glb"
+      ]
+    },
+    "geometryMemoryBytes": 2700432,
+    "load_seconds": 4.61
+  },
+  "far_building_tiles": [
+    "http://127.0.0.1:8765/upgrade/tiles/buildings/4-0-near.glb",
+    "http://127.0.0.1:8765/upgrade/tiles/buildings/5-0-near.glb",
+    "http://127.0.0.1:8765/upgrade/tiles/buildings/3-0-near.glb",
+    "http://127.0.0.1:8765/upgrade/tiles/buildings/2-0-near.glb",
+    "http://127.0.0.1:8765/upgrade/tiles/buildings/1-0-near.glb",
+    "http://127.0.0.1:8765/upgrade/tiles/buildings/2-1-near.glb",
+    "http://127.0.0.1:8765/upgrade/tiles/buildings/3-1-near.glb",
+    "http://127.0.0.1:8765/upgrade/tiles/buildings/1-1-near.glb",
+    "http://127.0.0.1:8765/upgrade/tiles/buildings/4-1-near.glb",
+    "http://127.0.0.1:8765/upgrade/tiles/buildings/5-1-near.glb",
+    "http://127.0.0.1:8765/upgrade/tiles/buildings/3-2-far.glb",
+    "http://127.0.0.1:8765/upgrade/tiles/buildings/4-2-far.glb",
+    "http://127.0.0.1:8765/upgrade/tiles/buildings/5-2-far.glb",
+    "http://127.0.0.1:8765/upgrade/tiles/buildings/2-2-far.glb",
+    "http://127.0.0.1:8765/upgrade/tiles/buildings/0-1-far.glb",
+    "http://127.0.0.1:8765/upgrade/tiles/buildings/1-2-far.glb",
+    "http://127.0.0.1:8765/upgrade/tiles/buildings/6-2-far.glb",
+    "http://127.0.0.1:8765/upgrade/tiles/buildings/0-2-far.glb",
+    "http://127.0.0.1:8765/upgrade/tiles/buildings/5-3-far.glb",
+    "http://127.0.0.1:8765/upgrade/tiles/buildings/2-3-far.glb",
+    "http://127.0.0.1:8765/upgrade/tiles/buildings/1-3-far.glb"
+  ],
+  "near_building_tiles": [
+    "http://127.0.0.1:8765/upgrade/tiles/buildings/2-0-near.glb",
+    "http://127.0.0.1:8765/upgrade/tiles/buildings/2-1-near.glb",
+    "http://127.0.0.1:8765/upgrade/tiles/buildings/1-0-near.glb",
+    "http://127.0.0.1:8765/upgrade/tiles/buildings/3-1-near.glb",
+    "http://127.0.0.1:8765/upgrade/tiles/buildings/1-1-near.glb",
+    "http://127.0.0.1:8765/upgrade/tiles/buildings/3-2-near.glb",
+    "http://127.0.0.1:8765/upgrade/tiles/buildings/2-2-near.glb",
+    "http://127.0.0.1:8765/upgrade/tiles/buildings/1-2-near.glb",
+    "http://127.0.0.1:8765/upgrade/tiles/buildings/0-1-near.glb",
+    "http://127.0.0.1:8765/upgrade/tiles/buildings/0-2-near.glb",
+    "http://127.0.0.1:8765/upgrade/tiles/buildings/2-3-near.glb",
+    "http://127.0.0.1:8765/upgrade/tiles/buildings/1-3-near.glb"
+  ],
+  "lod_switch_verified": true,
+  "building_toggle_changes_tileset": true,
+  "top_mode": "top",
+  "zoom_works": true,
+  "report_opens": true,
+  "rotation_works": true,
+  "desktop_end": {
+    "errors": [],
+    "tileFailures": [],
+    "memory": 3158664,
+    "loaded": 159
+  },
+  "mobile": {
+    "ready": true,
+    "errors": [],
+    "loadedLayers": [
+      "buildings",
+      "roads",
+      "water",
+      "terrain",
+      "green",
+      "sports",
+      "public",
+      "trees",
+      "boundary"
+    ],
+    "mode": "oblique",
+    "tileLoads": [
+      {
+        "layer": "buildings",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/buildings/2-3-far.glb"
+      },
+      {
+        "layer": "buildings",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/buildings/5-0-far.glb"
+      },
+      {
+        "layer": "buildings",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/buildings/0-2-far.glb"
+      },
+      {
+        "layer": "buildings",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/buildings/5-3-far.glb"
+      },
+      {
+        "layer": "buildings",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/buildings/4-0-far.glb"
+      },
+      {
+        "layer": "roads",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/roads/3-0-near.glb"
+      },
+      {
+        "layer": "roads",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/roads/5-0-near.glb"
+      },
+      {
+        "layer": "roads",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/roads/4-0-near.glb"
+      },
+      {
+        "layer": "buildings",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/buildings/3-0-far.glb"
+      },
+      {
+        "layer": "roads",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/roads/1-0-near.glb"
+      },
+      {
+        "layer": "roads",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/roads/2-1-near.glb"
+      },
+      {
+        "layer": "roads",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/roads/3-1-near.glb"
+      },
+      {
+        "layer": "buildings",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/buildings/2-0-far.glb"
+      },
+      {
+        "layer": "roads",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/roads/4-1-near.glb"
+      },
+      {
+        "layer": "roads",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/roads/5-2-near.glb"
+      },
+      {
+        "layer": "roads",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/roads/1-1-near.glb"
+      },
+      {
+        "layer": "buildings",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/buildings/1-0-far.glb"
+      },
+      {
+        "layer": "roads",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/roads/0-1-near.glb"
+      },
+      {
+        "layer": "roads",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/roads/3-2-near.glb"
+      },
+      {
+        "layer": "roads",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/roads/2-2-near.glb"
+      },
+      {
+        "layer": "buildings",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/buildings/2-1-far.glb"
+      },
+      {
+        "layer": "roads",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/roads/2-3-near.glb"
+      },
+      {
+        "layer": "roads",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/roads/0-2-near.glb"
+      },
+      {
+        "layer": "roads",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/roads/5-3-near.glb"
+      },
+      {
+        "layer": "buildings",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/buildings/3-1-far.glb"
+      },
+      {
+        "layer": "water",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/water/2-1-near.glb"
+      },
+      {
+        "layer": "water",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/water/2-0-near.glb"
+      },
+      {
+        "layer": "water",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/water/4-0-near.glb"
+      },
+      {
+        "layer": "buildings",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/buildings/5-1-far.glb"
+      },
+      {
+        "layer": "water",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/water/3-2-near.glb"
+      },
+      {
+        "layer": "water",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/water/1-0-near.glb"
+      },
+      {
+        "layer": "water",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/water/5-2-near.glb"
+      },
+      {
+        "layer": "buildings",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/buildings/4-1-far.glb"
+      },
+      {
+        "layer": "water",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/water/0-2-near.glb"
+      },
+      {
+        "layer": "water",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/water/0-1-near.glb"
+      },
+      {
+        "layer": "water",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/water/1-2-near.glb"
+      },
+      {
+        "layer": "buildings",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/buildings/1-1-far.glb"
+      },
+      {
+        "layer": "terrain",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/terrain/2-0-near.glb"
+      },
+      {
+        "layer": "terrain",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/terrain/3-0-near.glb"
+      },
+      {
+        "layer": "terrain",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/terrain/4-0-near.glb"
+      },
+      {
+        "layer": "buildings",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/buildings/5-2-far.glb"
+      },
+      {
+        "layer": "terrain",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/terrain/1-0-near.glb"
+      },
+      {
+        "layer": "terrain",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/terrain/2-1-near.glb"
+      },
+      {
+        "layer": "terrain",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/terrain/3-1-near.glb"
+      },
+      {
+        "layer": "buildings",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/buildings/4-2-far.glb"
+      },
+      {
+        "layer": "terrain",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/terrain/4-2-near.glb"
+      },
+      {
+        "layer": "terrain",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/terrain/1-1-near.glb"
+      },
+      {
+        "layer": "terrain",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/terrain/5-2-near.glb"
+      },
+      {
+        "layer": "buildings",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/buildings/3-2-far.glb"
+      },
+      {
+        "layer": "terrain",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/terrain/0-1-near.glb"
+      },
+      {
+        "layer": "terrain",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/terrain/2-2-near.glb"
+      },
+      {
+        "layer": "terrain",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/terrain/3-2-near.glb"
+      },
+      {
+        "layer": "buildings",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/buildings/6-2-far.glb"
+      },
+      {
+        "layer": "terrain",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/terrain/4-3-near.glb"
+      },
+      {
+        "layer": "terrain",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/terrain/5-3-near.glb"
+      },
+      {
+        "layer": "terrain",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/terrain/0-2-near.glb"
+      },
+      {
+        "layer": "buildings",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/buildings/2-2-far.glb"
+      },
+      {
+        "layer": "terrain",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/terrain/1-3-near.glb"
+      },
+      {
+        "layer": "green",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/green/5-0-near.glb"
+      },
+      {
+        "layer": "green",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/green/4-0-near.glb"
+      },
+      {
+        "layer": "buildings",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/buildings/0-1-far.glb"
+      },
+      {
+        "layer": "green",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/green/4-1-near.glb"
+      },
+      {
+        "layer": "green",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/green/3-1-near.glb"
+      },
+      {
+        "layer": "green",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/green/2-0-near.glb"
+      },
+      {
+        "layer": "buildings",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/buildings/1-2-far.glb"
+      },
+      {
+        "layer": "green",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/green/1-1-near.glb"
+      },
+      {
+        "layer": "green",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/green/5-1-near.glb"
+      },
+      {
+        "layer": "green",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/green/1-0-near.glb"
+      },
+      {
+        "layer": "buildings",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/buildings/1-3-far.glb"
+      },
+      {
+        "layer": "green",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/green/0-1-near.glb"
+      },
+      {
+        "layer": "sports",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/sports/4-0-near.glb"
+      },
+      {
+        "layer": "sports",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/sports/3-0-near.glb"
+      },
+      {
+        "layer": "roads",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/roads/2-0-near.glb"
+      },
+      {
+        "layer": "sports",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/sports/5-2-near.glb"
+      },
+      {
+        "layer": "sports",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/sports/5-1-near.glb"
+      },
+      {
+        "layer": "sports",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/sports/4-1-near.glb"
+      },
+      {
+        "layer": "roads",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/roads/5-1-near.glb"
+      },
+      {
+        "layer": "sports",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/sports/2-2-near.glb"
+      },
+      {
+        "layer": "sports",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/sports/3-2-near.glb"
+      },
+      {
+        "layer": "sports",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/sports/1-1-near.glb"
+      },
+      {
+        "layer": "roads",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/roads/4-2-near.glb"
+      },
+      {
+        "layer": "sports",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/sports/0-2-near.glb"
+      },
+      {
+        "layer": "sports",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/sports/1-2-near.glb"
+      },
+      {
+        "layer": "public",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/public/5-0-near.glb"
+      },
+      {
+        "layer": "roads",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/roads/1-2-near.glb"
+      },
+      {
+        "layer": "public",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/public/4-2-near.glb"
+      },
+      {
+        "layer": "public",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/public/2-1-near.glb"
+      },
+      {
+        "layer": "public",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/public/2-0-near.glb"
+      },
+      {
+        "layer": "roads",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/roads/1-3-near.glb"
+      },
+      {
+        "layer": "trees",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/trees/3-0-near.glb"
+      },
+      {
+        "layer": "trees",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/trees/2-0-near.glb"
+      },
+      {
+        "layer": "trees",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/trees/4-0-near.glb"
+      },
+      {
+        "layer": "water",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/water/1-1-near.glb"
+      },
+      {
+        "layer": "trees",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/trees/1-1-near.glb"
+      },
+      {
+        "layer": "trees",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/trees/2-1-near.glb"
+      },
+      {
+        "layer": "trees",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/trees/1-0-near.glb"
+      },
+      {
+        "layer": "water",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/water/4-2-near.glb"
+      },
+      {
+        "layer": "trees",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/trees/1-2-near.glb"
+      },
+      {
+        "layer": "trees",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/trees/0-1-near.glb"
+      },
+      {
+        "layer": "boundary",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/boundary/5-0-near.glb"
+      },
+      {
+        "layer": "terrain",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/terrain/5-0-near.glb"
+      },
+      {
+        "layer": "boundary",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/boundary/2-0-near.glb"
+      },
+      {
+        "layer": "boundary",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/boundary/4-0-near.glb"
+      },
+      {
+        "layer": "boundary",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/boundary/3-0-near.glb"
+      },
+      {
+        "layer": "terrain",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/terrain/4-1-near.glb"
+      },
+      {
+        "layer": "terrain",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/terrain/5-1-near.glb"
+      },
+      {
+        "layer": "boundary",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/boundary/1-0-near.glb"
+      },
+      {
+        "layer": "boundary",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/boundary/5-1-near.glb"
+      },
+      {
+        "layer": "boundary",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/boundary/3-1-near.glb"
+      },
+      {
+        "layer": "terrain",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/terrain/6-2-near.glb"
+      },
+      {
+        "layer": "boundary",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/boundary/1-1-near.glb"
+      },
+      {
+        "layer": "boundary",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/boundary/3-2-near.glb"
+      },
+      {
+        "layer": "boundary",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/boundary/6-2-near.glb"
+      },
+      {
+        "layer": "terrain",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/terrain/1-2-near.glb"
+      },
+      {
+        "layer": "boundary",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/boundary/1-2-near.glb"
+      },
+      {
+        "layer": "boundary",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/boundary/4-3-near.glb"
+      },
+      {
+        "layer": "boundary",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/boundary/5-3-near.glb"
+      },
+      {
+        "layer": "terrain",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/terrain/2-3-near.glb"
+      },
+      {
+        "layer": "boundary",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/boundary/-1-1-near.glb"
+      },
+      {
+        "layer": "boundary",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/boundary/2-2-near.glb"
+      },
+      {
+        "layer": "boundary",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/boundary/2-3-near.glb"
+      },
+      {
+        "layer": "green",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/green/3-0-near.glb"
+      },
+      {
+        "layer": "boundary",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/boundary/1-3-near.glb"
+      },
+      {
+        "layer": "boundary",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/boundary/0-2-near.glb"
+      },
+      {
+        "layer": "boundary",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/boundary/0-1-near.glb"
+      },
+      {
+        "layer": "green",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/green/2-1-near.glb"
+      },
+      {
+        "layer": "boundary",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/boundary/4-2-near.glb"
+      },
+      {
+        "layer": "boundary",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/boundary/5-2-near.glb"
+      },
+      {
+        "layer": "boundary",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/boundary/4-1-near.glb"
+      },
+      {
+        "layer": "green",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/green/5-2-near.glb"
+      },
+      {
+        "layer": "trees",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/trees/5-2-near.glb"
+      },
+      {
+        "layer": "trees",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/trees/3-1-near.glb"
+      },
+      {
+        "layer": "boundary",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/boundary/5--1-near.glb"
+      },
+      {
+        "layer": "sports",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/sports/2-0-near.glb"
+      },
+      {
+        "layer": "sports",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/sports/0-1-near.glb"
+      },
+      {
+        "layer": "public",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/public/1-1-near.glb"
+      },
+      {
+        "layer": "public",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/public/4-0-near.glb"
+      },
+      {
+        "layer": "sports",
+        "url": "http://127.0.0.1:8765/upgrade/tiles/sports/2-1-near.glb"
+      }
+    ],
+    "tileFailures": [],
+    "primitiveCount": 9,
+    "buildings": 669,
+    "triangles": 45370,
+    "tileStreaming": true,
+    "buildingCells": 21,
+    "selected": {
+      "buildings": [
+        "http://127.0.0.1:8765/upgrade/tiles/buildings/5-0-far.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/buildings/4-0-far.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/buildings/3-0-far.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/buildings/2-0-far.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/buildings/1-0-far.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/buildings/2-1-far.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/buildings/3-1-far.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/buildings/5-1-far.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/buildings/4-1-far.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/buildings/1-1-far.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/buildings/5-2-far.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/buildings/4-2-far.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/buildings/3-2-far.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/buildings/6-2-far.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/buildings/2-2-far.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/buildings/0-1-far.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/buildings/1-2-far.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/buildings/5-3-far.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/buildings/0-2-far.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/buildings/2-3-far.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/buildings/1-3-far.glb"
+      ],
+      "roads": [
+        "http://127.0.0.1:8765/upgrade/tiles/roads/4-0-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/roads/5-0-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/roads/3-0-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/roads/2-0-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/roads/3-1-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/roads/2-1-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/roads/1-0-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/roads/5-1-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/roads/1-1-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/roads/4-1-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/roads/5-2-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/roads/4-2-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/roads/3-2-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/roads/2-2-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/roads/0-1-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/roads/1-2-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/roads/5-3-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/roads/0-2-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/roads/2-3-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/roads/1-3-near.glb"
+      ],
+      "water": [
+        "http://127.0.0.1:8765/upgrade/tiles/water/4-0-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/water/2-0-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/water/2-1-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/water/1-1-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/water/1-0-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/water/5-2-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/water/3-2-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/water/4-2-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/water/1-2-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/water/0-2-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/water/0-1-near.glb"
+      ],
+      "terrain": [
+        "http://127.0.0.1:8765/upgrade/tiles/terrain/5-0-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/terrain/4-0-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/terrain/3-0-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/terrain/2-0-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/terrain/4-1-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/terrain/3-1-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/terrain/2-1-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/terrain/1-0-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/terrain/5-1-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/terrain/1-1-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/terrain/5-2-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/terrain/4-2-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/terrain/6-2-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/terrain/3-2-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/terrain/2-2-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/terrain/0-1-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/terrain/1-2-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/terrain/5-3-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/terrain/4-3-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/terrain/0-2-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/terrain/2-3-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/terrain/1-3-near.glb"
+      ],
+      "green": [
+        "http://127.0.0.1:8765/upgrade/tiles/green/4-0-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/green/5-0-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/green/3-0-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/green/2-0-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/green/3-1-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/green/4-1-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/green/2-1-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/green/1-0-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/green/5-1-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/green/1-1-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/green/5-2-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/green/0-1-near.glb"
+      ],
+      "sports": [
+        "http://127.0.0.1:8765/upgrade/tiles/sports/3-0-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/sports/4-0-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/sports/2-0-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/sports/4-1-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/sports/5-1-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/sports/5-2-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/sports/2-1-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/sports/1-1-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/sports/3-2-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/sports/2-2-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/sports/0-1-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/sports/1-2-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/sports/0-2-near.glb"
+      ],
+      "public": [
+        "http://127.0.0.1:8765/upgrade/tiles/public/5-0-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/public/4-0-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/public/2-0-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/public/2-1-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/public/4-2-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/public/1-1-near.glb"
+      ],
+      "trees": [
+        "http://127.0.0.1:8765/upgrade/tiles/trees/4-0-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/trees/3-0-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/trees/2-0-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/trees/3-1-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/trees/1-0-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/trees/2-1-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/trees/1-1-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/trees/5-2-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/trees/0-1-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/trees/1-2-near.glb"
+      ],
+      "boundary": [
+        "http://127.0.0.1:8765/upgrade/tiles/boundary/5-0-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/boundary/5--1-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/boundary/4-0-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/boundary/3-0-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/boundary/2-0-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/boundary/4-1-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/boundary/3-1-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/boundary/1-0-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/boundary/5-1-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/boundary/5-2-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/boundary/4-2-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/boundary/6-2-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/boundary/3-2-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/boundary/1-1-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/boundary/0-1-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/boundary/5-3-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/boundary/4-3-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/boundary/1-2-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/boundary/0-2-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/boundary/2-2-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/boundary/2-3-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/boundary/-1-1-near.glb",
+        "http://127.0.0.1:8765/upgrade/tiles/boundary/1-3-near.glb"
+      ]
+    },
+    "geometryMemoryBytes": 2346120,
+    "horizontal_overflow": false
+  },
+  "original_viewer_still_works": true,
+  "page_errors": [],
+  "failed_http_responses": []
+}

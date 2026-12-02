@@ -1,0 +1,9 @@
+{
+  "exported_model_buildings": 292,
+  "missing_nodes": [],
+  "max_footprint_vertex_displacement_m": 5.9e-05,
+  "max_building_height_error_m": 0.012452,
+  "tolerance_m": 0.02,
+  "passed": true,
+  "axis_mapping": "glTF(X,Y,Z)->ENU(X,-Z,Y); Cesium forwardAxis=X, upAxis=Y"
+}

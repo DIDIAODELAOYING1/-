@@ -1,0 +1,100 @@
+{
+  "baseline_ledger": "../../data/sources.json",
+  "baseline_boundary": "https://www.openstreetmap.org/relation/12384400",
+  "overture": {
+    "release": "2026-11-18.0",
+    "client": "overturemaps 2.1.1",
+    "query_bbox": [
+      113.337,
+      23.152,
+      113.37,
+      23.169
+    ],
+    "catalog": "https://stac.overturemaps.org/2026-11-18.0/collections.parquet",
+    "public_data": "s3://overturemaps-us-west-2/release/2026-11-18.0/theme=buildings/type=building/",
+    "download_command": "python -m overturemaps download -r 2026-11-18.0 --no-stac --bbox=113.337,23.152,113.370,23.169 -f geojson --type=building -o data/upgrade/overture-buildings.geojson",
+    "license": "ODbL-1.0",
+    "official_licensing": "https://docs.overturemaps.org/guides/buildings/",
+    "attribution": "© OpenStreetMap contributors; © Overture Maps Foundation; East Asian Buildings, Qian Shi et al., CC BY 4.0, doi:10.5281/zenodo.8174931",
+    "source_geometry_date": "not established by this project; release date is not imagery capture date",
+    "acquired_at": "2026-12-02T07:32:25.845942+00:00",
+    "height": "All 377 added features lacked usable height/num_floors; estimated 12 m, explicitly flagged",
+    "coordinate_system": "WGS84; no GCJ-02 rectification",
+    "contributing_source_for_added": "doi:10.5281/zenodo.8174931"
+  },
+  "code": {
+    "map2model": {
+      "repository": "https://github.com/lxie-leo/map2model",
+      "commit": "97458a08f324417b980c1f31f8592d75be44735d",
+      "commit_date": "2026-09-28T17:29:48+08:00",
+      "license": "AGPL-3.0-or-later",
+      "inspected_branch": "main"
+    },
+    "OSM2World": {
+      "repository": "https://github.com/tordanik/OSM2World",
+      "commit": "8a1c17e6a25f5238ca532c9460f69401151b4fd7",
+      "commit_date": "2026-11-17T17:07:51+01:00",
+      "license": "MIT",
+      "inspected_branch": "master"
+    },
+    "BlenderGIS": {
+      "repository": "https://github.com/domlysz/BlenderGIS",
+      "commit": "2add45ffec547f419cc77563a7fe976fd6c8f0c4",
+      "commit_date": "2025-12-20T19:00:37+01:00",
+      "license": "GPL-3.0-or-later",
+      "inspected_branch": "master"
+    },
+    "blosm": {
+      "repository": "https://github.com/vvoovv/blosm",
+      "commit": "07d6963ca81790465167fa07c2f0afe53e0b7550",
+      "commit_date": "2026-11-27T20:36:06+01:00",
+      "license": "GPL-3.0-or-later",
+      "inspected_branch": "release"
+    },
+    "cesium": {
+      "repository": "https://github.com/CesiumGS/cesium",
+      "commit": "8c60ed312a1935a2fc6e22b6dcd1d6449bb8916c",
+      "commit_date": "2026-12-01T16:49:55-05:00",
+      "license": "Apache-2.0",
+      "inspected_branch": "main"
+    }
+  },
+  "files": [
+    {
+      "file": "data/upgrade/baseline-files.json",
+      "bytes": 54530,
+      "sha256": "26312941d2b02a1e0d708cb8d2a85ee25ea11d590fdeb72bac18a84cb133f2a6"
+    },
+    {
+      "file": "data/upgrade/opensource-repositories.json",
+      "bytes": 1277,
+      "sha256": "bea52ff08e101cda2732cb54223d661b630fc35de1c8221af7a2700ca8afe586"
+    },
+    {
+      "file": "data/upgrade/overture-buildings.geojson",
+      "bytes": 1253086,
+      "sha256": "f44d2bac6574b021bec671b962ceee255f53519e2c14186d33cf9550edb683dc"
+    },
+    {
+      "file": "data/upgrade/overture-buildings.geojson.state",
+      "bytes": 411,
+      "sha256": "6c0bc9ceaac2b0a25bf72812da283bdda8578d2f3c31a3c224ef6fb2cf099f67"
+    },
+    {
+      "file": "data/upgrade/overture-stac-index.parquet",
+      "bytes": 152222,
+      "sha256": "1291c9621e79c3fa65a029621ce2474fb235dbcc10aa18e7a7f323dff3f10b1c"
+    },
+    {
+      "file": "data/upgrade/runtime-versions.json",
+      "bytes": 158,
+      "sha256": "9f34143c293969d6f9506a05f38f57109957ec32ce83ba02a279f0a711ed2936"
+    }
+  ],
+  "quality_filter": {
+    "excluded_spatial_conflicts": 21,
+    "threshold": 0.35,
+    "reference_features": "OSM leisure=pitch/track or natural=water",
+    "meaning": "candidate withheld for review; not a claim that either input is certainly incorrect"
+  }
+}

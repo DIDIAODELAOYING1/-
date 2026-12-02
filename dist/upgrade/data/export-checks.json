@@ -1,0 +1,22 @@
+{
+  "original_files_checked": 437,
+  "original_files_changed": [],
+  "exported_payloads_checked": 159,
+  "bounding_volume_failures": [],
+  "material_failures": [],
+  "all_near_triangles": 45370,
+  "building_far_triangles": 9873,
+  "all_near_triangles_match_manifest": true,
+  "max_payload_bytes": 128280,
+  "max_exported_footprint_displacement_m": 6.036750760110054e-05,
+  "footprint_tolerance_m": 0.02,
+  "retained_source_features": 669,
+  "source_ids_unique": true,
+  "overture_contributing_datasets": {
+    "doi:10.5281/zenodo.8174931": 377
+  },
+  "building_lod_preserves_3d_volumes": true,
+  "lod_error_bound_conservative_m": 12,
+  "max_computed_lod_displacement_bound_m": 2.4393002115770006,
+  "passed": true
+}
