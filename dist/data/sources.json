@@ -1,0 +1,71 @@
+{
+  "accessed_at_local": "2026-12-02 Asia/Shanghai",
+  "osm": {
+    "geometry_url": "https://api.openstreetmap.org/api/0.6/map?bbox=113.337,23.152,113.370,23.169",
+    "boundary_url": "https://www.openstreetmap.org/relation/12384400",
+    "boundary_snapshot_time": "2026-12-02T06:41:05Z",
+    "license": "ODbL 1.0",
+    "license_url": "https://opendatacommons.org/licenses/odbl/1-0/"
+  },
+  "official_map": {
+    "url": "https://www.scau.edu.cn/17991/list.htm",
+    "pdf_url": "https://www.scau.edu.cn/_upload/article/files/91/7b/44ce55df4b02a79ed9c344cb8705/2fbcfa2e-c34a-4dd2-a780-c524d80e6128.pdf",
+    "use": "Visual cross-check only. Not traced, not redistributed. No georeferencing or reuse license found."
+  },
+  "official_area": {
+    "url": "https://scau.edu.cn/index.psp",
+    "wushan_mu": 4395,
+    "m2": 2930000
+  },
+  "terrain": {
+    "url": "https://s3.amazonaws.com/elevation-tiles-prod/skadi/N23/N23E113.hgt.gz",
+    "catalog": "https://registry.opendata.aws/terrain-tiles/",
+    "documentation": "https://github.com/tilezen/joerd/blob/master/docs/formats.md",
+    "attribution": "Mapzen / USGS SRTM. SRTM data courtesy of the U.S. Geological Survey.",
+    "license_reference": "https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
+    "resolution": "1 arcsecond",
+    "datum": "EGM96 orthometric height"
+  },
+  "geoid": {
+    "url": "https://download.osgeo.org/proj/vdatum/egm96_15/egm96_15.gtx",
+    "model": "NGA EGM96 15 arcminute geoid grid",
+    "formula": "h_WGS84 = H_EGM96 + N_EGM96"
+  },
+  "cesium": {
+    "version": "1.147.0",
+    "url": "https://github.com/CesiumGS/cesium",
+    "license": "Apache-2.0"
+  },
+  "files": [
+    {
+      "file": "data/raw/egm96_15.gtx",
+      "bytes": 4153000,
+      "sha256": "c02a6eb70a7a78efebe5adf3ade626eb75390e170bb8b3f36136a2c28f5326a0"
+    },
+    {
+      "file": "data/raw/N23E113.hgt.gz",
+      "bytes": 11957153,
+      "sha256": "1e3aa02d34d4f73f099a39a647ad6a09579e12208c0036f995e5ed73291403a2"
+    },
+    {
+      "file": "data/raw/osm-boundary.json",
+      "bytes": 13458,
+      "sha256": "1c02864ae958b5a58d2f4234e603354b3475ad04e5cd9964e8dd97a9cc2be3f7"
+    },
+    {
+      "file": "data/raw/osm-features.json",
+      "bytes": 3287403,
+      "sha256": "248773c30e22644165577ee9974ee481eb57042fa5cab92356b85787d51539ba"
+    },
+    {
+      "file": "data/raw/osm-map.osm",
+      "bytes": 3297893,
+      "sha256": "f6a88faa752eddcaf5770925d2c5136fd21d3f2b9511d3aad49734797b80bead"
+    },
+    {
+      "file": "data/raw/overpass-query.txt",
+      "bytes": 657,
+      "sha256": "a68ab7512d34bd5a817e7c34d5dc8fd47ba2641654ba360536743ec233912685"
+    }
+  ]
+}

@@ -1,0 +1,3359 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              113.338356,
+              23.161301699999996
+            ],
+            [
+              113.3382779,
+              23.1614196
+            ],
+            [
+              113.3382485,
+              23.161582399999997
+            ],
+            [
+              113.33831260000001,
+              23.161773000000007
+            ],
+            [
+              113.3384993,
+              23.161804300000014
+            ],
+            [
+              113.33855154207032,
+              23.16189960545236
+            ],
+            [
+              113.33855162063732,
+              23.161177172490472
+            ],
+            [
+              113.338356,
+              23.161301699999996
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "grid_id": "01-05",
+        "campus_area_m2": 1650,
+        "acquired_building_centroids": 0,
+        "mapped_green_fraction": 0.0,
+        "review_priority": "normal",
+        "meaning": "No mapped centroid is an inspection signal, not proof of missing buildings"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              113.3399769,
+              23.159436700000008
+            ],
+            [
+              113.33991600000002,
+              23.159054599999997
+            ],
+            [
+              113.3389615,
+              23.158999400000003
+            ],
+            [
+              113.33887960000001,
+              23.159058600000012
+            ],
+            [
+              113.3388489,
+              23.159111999999997
+            ],
+            [
+              113.3388986,
+              23.1598993
+            ],
+            [
+              113.3389389579992,
+              23.160599354555224
+            ],
+            [
+              113.34099306955333,
+              23.160599527099784
+            ],
+            [
+              113.34099317240074,
+              23.159464621690336
+            ],
+            [
+              113.3399769,
+              23.159436700000008
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "grid_id": "02-04",
+        "campus_area_m2": 32404,
+        "acquired_building_centroids": 7,
+        "mapped_green_fraction": 0.245,
+        "review_priority": "normal",
+        "meaning": "No mapped centroid is an inspection signal, not proof of missing buildings"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              113.3389217935911,
+              23.16285676525047
+            ],
+            [
+              113.34099286496745,
+              23.162856939336194
+            ],
+            [
+              113.34099306955333,
+              23.160599527099784
+            ],
+            [
+              113.3389389579992,
+              23.160599354555224
+            ],
+            [
+              113.3389535,
+              23.1608516
+            ],
+            [
+              113.338654,
+              23.161112000000006
+            ],
+            [
+              113.33855162063732,
+              23.161177172490472
+            ],
+            [
+              113.33855154207032,
+              23.16189960545236
+            ],
+            [
+              113.3387207,
+              23.16220820000001
+            ],
+            [
+              113.33881,
+              23.162474200000002
+            ],
+            [
+              113.3389289,
+              23.162471200000002
+            ],
+            [
+              113.3389362,
+              23.16284
+            ],
+            [
+              113.3389217935911,
+              23.16285676525047
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "grid_id": "02-05",
+        "campus_area_m2": 57993,
+        "acquired_building_centroids": 8,
+        "mapped_green_fraction": 0.0,
+        "review_priority": "normal",
+        "meaning": "No mapped centroid is an inspection signal, not proof of missing buildings"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              113.3388623,
+              23.16292600000001
+            ],
+            [
+              113.3385514304749,
+              23.162925701183987
+            ],
+            [
+              113.33855136574378,
+              23.16352086931816
+            ],
+            [
+              113.34099280568186,
+              23.16351105975831
+            ],
+            [
+              113.34099286496745,
+              23.162856939336194
+            ],
+            [
+              113.3389217935911,
+              23.16285676525047
+            ],
+            [
+              113.3388623,
+              23.16292600000001
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "grid_id": "02-06",
+        "campus_area_m2": 17982,
+        "acquired_building_centroids": 1,
+        "mapped_green_fraction": 0.0,
+        "review_priority": "normal",
+        "meaning": "No mapped centroid is an inspection signal, not proof of missing buildings"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              113.3423746,
+              23.159108500000006
+            ],
+            [
+              113.34230790000001,
+              23.159208400000008
+            ],
+            [
+              113.34225569999997,
+              23.159499299999997
+            ],
+            [
+              113.34099317240074,
+              23.159464621690336
+            ],
+            [
+              113.34099306955333,
+              23.160599527099784
+            ],
+            [
+              113.34343445563444,
+              23.160599697343862
+            ],
+            [
+              113.34343455799969,
+              23.159187708138408
+            ],
+            [
+              113.3423746,
+              23.159108500000006
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "grid_id": "03-04",
+        "campus_area_m2": 35278,
+        "acquired_building_centroids": 8,
+        "mapped_green_fraction": 0.15,
+        "review_priority": "normal",
+        "meaning": "No mapped centroid is an inspection signal, not proof of missing buildings"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              113.34099306955333,
+              23.160599527099784
+            ],
+            [
+              113.34099286496745,
+              23.162856939336194
+            ],
+            [
+              113.34343429196574,
+              23.162857109588302
+            ],
+            [
+              113.34343445563444,
+              23.160599697343862
+            ],
+            [
+              113.34099306955333,
+              23.160599527099784
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "grid_id": "03-05",
+        "campus_area_m2": 62500,
+        "acquired_building_centroids": 14,
+        "mapped_green_fraction": 0.0,
+        "review_priority": "normal",
+        "meaning": "No mapped centroid is an inspection signal, not proof of missing buildings"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              113.341256,
+              23.163510000000002
+            ],
+            [
+              113.3411961,
+              23.1643299
+            ],
+            [
+              113.3411681,
+              23.1648863
+            ],
+            [
+              113.34111714707035,
+              23.165114360522683
+            ],
+            [
+              113.3434341282815,
+              23.165114521186116
+            ],
+            [
+              113.34343429196574,
+              23.162857109588302
+            ],
+            [
+              113.34099286496745,
+              23.162856939336194
+            ],
+            [
+              113.34099280568186,
+              23.16351105975831
+            ],
+            [
+              113.341256,
+              23.163510000000002
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "grid_id": "03-06",
+        "campus_area_m2": 58750,
+        "acquired_building_centroids": 7,
+        "mapped_green_fraction": 0.0,
+        "review_priority": "normal",
+        "meaning": "No mapped centroid is an inspection signal, not proof of missing buildings"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              113.3411017,
+              23.1651835
+            ],
+            [
+              113.34099263859548,
+              23.16535449019866
+            ],
+            [
+              113.34099262770646,
+              23.165474621739797
+            ],
+            [
+              113.3410925,
+              23.165540900000003
+            ],
+            [
+              113.34102049999997,
+              23.165658400000005
+            ],
+            [
+              113.3419365,
+              23.1657817
+            ],
+            [
+              113.3422639,
+              23.16600110000001
+            ],
+            [
+              113.3424533,
+              23.166128100000012
+            ],
+            [
+              113.34262,
+              23.1666459
+            ],
+            [
+              113.343231,
+              23.1664345
+            ],
+            [
+              113.34343404483786,
+              23.16626523127435
+            ],
+            [
+              113.3434341282815,
+              23.165114521186116
+            ],
+            [
+              113.34111714707035,
+              23.165114360522683
+            ],
+            [
+              113.3411017,
+              23.1651835
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "grid_id": "03-07",
+        "campus_area_m2": 26198,
+        "acquired_building_centroids": 4,
+        "mapped_green_fraction": 0.0,
+        "review_priority": "normal",
+        "meaning": "No mapped centroid is an inspection signal, not proof of missing buildings"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              113.34584900000002,
+              23.157576000000013
+            ],
+            [
+              113.3457176,
+              23.15762750000001
+            ],
+            [
+              113.3450947,
+              23.157625200000005
+            ],
+            [
+              113.34496179999998,
+              23.15767410000001
+            ],
+            [
+              113.34444250000001,
+              23.158211400000003
+            ],
+            [
+              113.34425300000001,
+              23.158286900000007
+            ],
+            [
+              113.3437254,
+              23.158282500000013
+            ],
+            [
+              113.34371795738579,
+              23.158342301760097
+            ],
+            [
+              113.3458759644609,
+              23.158342416858652
+            ],
+            [
+              113.345876007381,
+              23.15755298655792
+            ],
+            [
+              113.34584900000002,
+              23.157576000000013
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "grid_id": "04-03",
+        "campus_area_m2": 10345,
+        "acquired_building_centroids": 1,
+        "mapped_green_fraction": 0.0,
+        "review_priority": "normal",
+        "meaning": "No mapped centroid is an inspection signal, not proof of missing buildings"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              113.34361110000002,
+              23.159200899999995
+            ],
+            [
+              113.34343455799969,
+              23.159187708138408
+            ],
+            [
+              113.34343445563444,
+              23.160599697343862
+            ],
+            [
+              113.34587584172102,
+              23.16059982975592
+            ],
+            [
+              113.3458759644609,
+              23.158342416858652
+            ],
+            [
+              113.34371795738579,
+              23.158342301760097
+            ],
+            [
+              113.34361110000002,
+              23.159200899999995
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "grid_id": "04-04",
+        "campus_area_m2": 60274,
+        "acquired_building_centroids": 4,
+        "mapped_green_fraction": 0.258,
+        "review_priority": "normal",
+        "meaning": "No mapped centroid is an inspection signal, not proof of missing buildings"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              113.34343445563444,
+              23.160599697343862
+            ],
+            [
+              113.34343429196574,
+              23.162857109588302
+            ],
+            [
+              113.34587571896951,
+              23.16285724200661
+            ],
+            [
+              113.34587584172102,
+              23.16059982975592
+            ],
+            [
+              113.34343445563444,
+              23.160599697343862
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "grid_id": "04-05",
+        "campus_area_m2": 62500,
+        "acquired_building_centroids": 6,
+        "mapped_green_fraction": 0.13,
+        "review_priority": "normal",
+        "meaning": "No mapped centroid is an inspection signal, not proof of missing buildings"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              113.34528379999999,
+              23.1643873
+            ],
+            [
+              113.34587564410894,
+              23.1642338290775
+            ],
+            [
+              113.34587571896951,
+              23.16285724200661
+            ],
+            [
+              113.34343429196574,
+              23.162857109588302
+            ],
+            [
+              113.3434341282815,
+              23.165114521186116
+            ],
+            [
+              113.34459778289381,
+              23.16511458902153
+            ],
+            [
+              113.34528379999999,
+              23.1643873
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "grid_id": "04-06",
+        "campus_area_m2": 54274,
+        "acquired_building_centroids": 9,
+        "mapped_green_fraction": 0.0,
+        "review_priority": "normal",
+        "meaning": "No mapped centroid is an inspection signal, not proof of missing buildings"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              113.3438009,
+              23.165959400000002
+            ],
+            [
+              113.34459778289381,
+              23.16511458902153
+            ],
+            [
+              113.3434341282815,
+              23.165114521186116
+            ],
+            [
+              113.34343404483786,
+              23.16626523127435
+            ],
+            [
+              113.3438009,
+              23.165959400000002
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "grid_id": "04-07",
+        "campus_area_m2": 7968,
+        "acquired_building_centroids": 0,
+        "mapped_green_fraction": 0.0,
+        "review_priority": "normal",
+        "meaning": "No mapped centroid is an inspection signal, not proof of missing buildings"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              113.3481401,
+              23.155277999999992
+            ],
+            [
+              113.3475808,
+              23.1552811
+            ],
+            [
+              113.3471426,
+              23.155283500000003
+            ],
+            [
+              113.34714399999999,
+              23.155557000000005
+            ],
+            [
+              113.3467678,
+              23.155636700000006
+            ],
+            [
+              113.34677489999999,
+              23.155722099999995
+            ],
+            [
+              113.3465018,
+              23.155725300000004
+            ],
+            [
+              113.3464563,
+              23.155726200000007
+            ],
+            [
+              113.3463015,
+              23.15572950000001
+            ],
+            [
+              113.3460681,
+              23.155734300000013
+            ],
+            [
+              113.34607534767521,
+              23.156085012451577
+            ],
+            [
+              113.34831739145713,
+              23.156085097885974
+            ],
+            [
+              113.34831742219868,
+              23.155236871219767
+            ],
+            [
+              113.3481401,
+              23.155277999999992
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "grid_id": "05-02",
+        "campus_area_m2": 15655,
+        "acquired_building_centroids": 1,
+        "mapped_green_fraction": 0.499,
+        "review_priority": "normal",
+        "meaning": "No mapped centroid is an inspection signal, not proof of missing buildings"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              113.34609610000001,
+              23.1570892
+            ],
+            [
+              113.3460526,
+              23.157333299999994
+            ],
+            [
+              113.34598829999999,
+              23.157457300000008
+            ],
+            [
+              113.345876007381,
+              23.15755298655792
+            ],
+            [
+              113.3458759644609,
+              23.158342416858652
+            ],
+            [
+              113.34831730963832,
+              23.15834251143423
+            ],
+            [
+              113.34831739145713,
+              23.156085097885974
+            ],
+            [
+              113.34607534767521,
+              23.156085012451577
+            ],
+            [
+              113.34609610000001,
+              23.1570892
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "grid_id": "05-03",
+        "campus_area_m2": 59299,
+        "acquired_building_centroids": 7,
+        "mapped_green_fraction": 0.501,
+        "review_priority": "normal",
+        "meaning": "No mapped centroid is an inspection signal, not proof of missing buildings"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              113.3458759644609,
+              23.158342416858652
+            ],
+            [
+              113.34587584172102,
+              23.16059982975592
+            ],
+            [
+              113.34831722781173,
+              23.160599924335965
+            ],
+            [
+              113.34831730963832,
+              23.15834251143423
+            ],
+            [
+              113.3458759644609,
+              23.158342416858652
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "grid_id": "05-04",
+        "campus_area_m2": 62500,
+        "acquired_building_centroids": 10,
+        "mapped_green_fraction": 0.288,
+        "review_priority": "normal",
+        "meaning": "No mapped centroid is an inspection signal, not proof of missing buildings"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              113.34587584172102,
+              23.16059982975592
+            ],
+            [
+              113.34587571896951,
+              23.16285724200661
+            ],
+            [
+              113.34831714597738,
+              23.162857336591117
+            ],
+            [
+              113.34831722781173,
+              23.160599924335965
+            ],
+            [
+              113.34587584172102,
+              23.16059982975592
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "grid_id": "05-05",
+        "campus_area_m2": 62500,
+        "acquired_building_centroids": 5,
+        "mapped_green_fraction": 0.049,
+        "review_priority": "normal",
+        "meaning": "No mapped centroid is an inspection signal, not proof of missing buildings"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              113.3464141,
+              23.164094200000008
+            ],
+            [
+              113.34653,
+              23.16427630000001
+            ],
+            [
+              113.3466652,
+              23.164320699999998
+            ],
+            [
+              113.34710960000001,
+              23.164671499999997
+            ],
+            [
+              113.3472594,
+              23.1649025
+            ],
+            [
+              113.34731447669172,
+              23.165114713935147
+            ],
+            [
+              113.34831706413527,
+              23.165114748199635
+            ],
+            [
+              113.34831714597738,
+              23.162857336591117
+            ],
+            [
+              113.34587571896951,
+              23.16285724200661
+            ],
+            [
+              113.34587564410894,
+              23.1642338290775
+            ],
+            [
+              113.3464141,
+              23.164094200000008
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "grid_id": "05-06",
+        "campus_area_m2": 50482,
+        "acquired_building_centroids": 5,
+        "mapped_green_fraction": 0.0,
+        "review_priority": "normal",
+        "meaning": "No mapped centroid is an inspection signal, not proof of missing buildings"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              113.34736080000002,
+              23.1652932
+            ],
+            [
+              113.3473946,
+              23.165528599999988
+            ],
+            [
+              113.3473174,
+              23.165839100000017
+            ],
+            [
+              113.347288,
+              23.16595710000001
+            ],
+            [
+              113.3467239630981,
+              23.167372101731644
+            ],
+            [
+              113.34815786165433,
+              23.167372154149163
+            ],
+            [
+              113.34831698454894,
+              23.16730973311613
+            ],
+            [
+              113.34831706413527,
+              23.165114748199635
+            ],
+            [
+              113.34731447669172,
+              23.165114713935147
+            ],
+            [
+              113.34736080000002,
+              23.1652932
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "grid_id": "05-07",
+        "campus_area_m2": 30212,
+        "acquired_building_centroids": 6,
+        "mapped_green_fraction": 0.0,
+        "review_priority": "normal",
+        "meaning": "No mapped centroid is an inspection signal, not proof of missing buildings"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              113.346702,
+              23.167427200000002
+            ],
+            [
+              113.34680540000001,
+              23.167473300000005
+            ],
+            [
+              113.3467651,
+              23.1679185
+            ],
+            [
+              113.34815786165433,
+              23.167372154149163
+            ],
+            [
+              113.3467239630981,
+              23.167372101731644
+            ],
+            [
+              113.346702,
+              23.167427200000002
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "grid_id": "05-08",
+        "campus_area_m2": 4252,
+        "acquired_building_centroids": 0,
+        "mapped_green_fraction": 0.0,
+        "review_priority": "normal",
+        "meaning": "No mapped centroid is an inspection signal, not proof of missing buildings"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              113.348956,
+              23.154768800000006
+            ],
+            [
+              113.34898889999998,
+              23.15509000000001
+            ],
+            [
+              113.3487092,
+              23.15514600000001
+            ],
+            [
+              113.34831742219868,
+              23.155236871219767
+            ],
+            [
+              113.34831739145713,
+              23.156085097885974
+            ],
+            [
+              113.35075869572788,
+              23.15608515462864
+            ],
+            [
+              113.35075871609283,
+              23.154961320312847
+            ],
+            [
+              113.348956,
+              23.154768800000006
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "grid_id": "06-02",
+        "campus_area_m2": 31551,
+        "acquired_building_centroids": 3,
+        "mapped_green_fraction": 0.413,
+        "review_priority": "normal",
+        "meaning": "No mapped centroid is an inspection signal, not proof of missing buildings"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              113.34831739145713,
+              23.156085097885974
+            ],
+            [
+              113.34831730963832,
+              23.15834251143423
+            ],
+            [
+              113.35075865481846,
+              23.15834256817959
+            ],
+            [
+              113.35075869572788,
+              23.15608515462864
+            ],
+            [
+              113.34831739145713,
+              23.156085097885974
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "grid_id": "06-03",
+        "campus_area_m2": 62500,
+        "acquired_building_centroids": 1,
+        "mapped_green_fraction": 0.497,
+        "review_priority": "normal",
+        "meaning": "No mapped centroid is an inspection signal, not proof of missing buildings"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              113.34831730963832,
+              23.15834251143423
+            ],
+            [
+              113.34831722781173,
+              23.160599924335965
+            ],
+            [
+              113.35075861390519,
+              23.160599981083994
+            ],
+            [
+              113.35075865481846,
+              23.15834256817959
+            ],
+            [
+              113.34831730963832,
+              23.15834251143423
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "grid_id": "06-04",
+        "campus_area_m2": 62500,
+        "acquired_building_centroids": 11,
+        "mapped_green_fraction": 0.126,
+        "review_priority": "normal",
+        "meaning": "No mapped centroid is an inspection signal, not proof of missing buildings"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              113.34831722781173,
+              23.160599924335965
+            ],
+            [
+              113.34831714597738,
+              23.162857336591117
+            ],
+            [
+              113.35075857298801,
+              23.16285739334182
+            ],
+            [
+              113.35075861390519,
+              23.160599981083994
+            ],
+            [
+              113.34831722781173,
+              23.160599924335965
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "grid_id": "06-05",
+        "campus_area_m2": 62500,
+        "acquired_building_centroids": 19,
+        "mapped_green_fraction": 0.0,
+        "review_priority": "normal",
+        "meaning": "No mapped centroid is an inspection signal, not proof of missing buildings"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              113.34831714597738,
+              23.162857336591117
+            ],
+            [
+              113.34831706413527,
+              23.165114748199635
+            ],
+            [
+              113.35075853206696,
+              23.165114804953014
+            ],
+            [
+              113.35075857298801,
+              23.16285739334182
+            ],
+            [
+              113.34831714597738,
+              23.162857336591117
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "grid_id": "06-06",
+        "campus_area_m2": 62500,
+        "acquired_building_centroids": 10,
+        "mapped_green_fraction": 0.0,
+        "review_priority": "normal",
+        "meaning": "No mapped centroid is an inspection signal, not proof of missing buildings"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              113.348469,
+              23.167250100000008
+            ],
+            [
+              113.3499078,
+              23.1669107
+            ],
+            [
+              113.35075850223438,
+              23.166760384201663
+            ],
+            [
+              113.35075853206696,
+              23.165114804953014
+            ],
+            [
+              113.34831706413527,
+              23.165114748199635
+            ],
+            [
+              113.34831698454894,
+              23.16730973311613
+            ],
+            [
+              113.348469,
+              23.167250100000008
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "grid_id": "06-07",
+        "campus_area_m2": 52403,
+        "acquired_building_centroids": 1,
+        "mapped_green_fraction": 0.0,
+        "review_priority": "normal",
+        "meaning": "No mapped centroid is an inspection signal, not proof of missing buildings"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              113.3520394,
+              23.154822599999996
+            ],
+            [
+              113.3520188,
+              23.154879
+            ],
+            [
+              113.35200420000001,
+              23.154919200000005
+            ],
+            [
+              113.3519935,
+              23.1549485
+            ],
+            [
+              113.3519804,
+              23.154961300000004
+            ],
+            [
+              113.3518999,
+              23.1550399
+            ],
+            [
+              113.35187760000001,
+              23.1550616
+            ],
+            [
+              113.3518396,
+              23.155064100000004
+            ],
+            [
+              113.35154419999999,
+              23.155083200000007
+            ],
+            [
+              113.3514721,
+              23.155037500000013
+            ],
+            [
+              113.35075871609283,
+              23.154961320312847
+            ],
+            [
+              113.35075869572788,
+              23.15608515462864
+            ],
+            [
+              113.3532,
+              23.156085173542866
+            ],
+            [
+              113.3532,
+              23.15457555196444
+            ],
+            [
+              113.3520394,
+              23.154822599999996
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "grid_id": "07-02",
+        "campus_area_m2": 33740,
+        "acquired_building_centroids": 1,
+        "mapped_green_fraction": 0.11,
+        "review_priority": "normal",
+        "meaning": "No mapped centroid is an inspection signal, not proof of missing buildings"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              113.35075869572788,
+              23.15608515462864
+            ],
+            [
+              113.35075865481846,
+              23.15834256817959
+            ],
+            [
+              113.3532,
+              23.1583425870947
+            ],
+            [
+              113.3532,
+              23.156085173542866
+            ],
+            [
+              113.35075869572788,
+              23.15608515462864
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "grid_id": "07-03",
+        "campus_area_m2": 62500,
+        "acquired_building_centroids": 7,
+        "mapped_green_fraction": 0.236,
+        "review_priority": "normal",
+        "meaning": "No mapped centroid is an inspection signal, not proof of missing buildings"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              113.35075865481846,
+              23.15834256817959
+            ],
+            [
+              113.35075861390519,
+              23.160599981083994
+            ],
+            [
+              113.3532,
+              23.1606
+            ],
+            [
+              113.3532,
+              23.1583425870947
+            ],
+            [
+              113.35075865481846,
+              23.15834256817959
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "grid_id": "07-04",
+        "campus_area_m2": 62500,
+        "acquired_building_centroids": 23,
+        "mapped_green_fraction": 0.267,
+        "review_priority": "normal",
+        "meaning": "No mapped centroid is an inspection signal, not proof of missing buildings"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              113.35075861390519,
+              23.160599981083994
+            ],
+            [
+              113.35075857298801,
+              23.16285739334182
+            ],
+            [
+              113.3532,
+              23.16285741225872
+            ],
+            [
+              113.3532,
+              23.1606
+            ],
+            [
+              113.35075861390519,
+              23.160599981083994
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "grid_id": "07-05",
+        "campus_area_m2": 62500,
+        "acquired_building_centroids": 26,
+        "mapped_green_fraction": 0.0,
+        "review_priority": "normal",
+        "meaning": "No mapped centroid is an inspection signal, not proof of missing buildings"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              113.35075857298801,
+              23.16285739334182
+            ],
+            [
+              113.35075853206696,
+              23.165114804953014
+            ],
+            [
+              113.3532,
+              23.16511482387081
+            ],
+            [
+              113.3532,
+              23.16285741225872
+            ],
+            [
+              113.35075857298801,
+              23.16285739334182
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "grid_id": "07-06",
+        "campus_area_m2": 62500,
+        "acquired_building_centroids": 2,
+        "mapped_green_fraction": 0.0,
+        "review_priority": "normal",
+        "meaning": "No mapped centroid is an inspection signal, not proof of missing buildings"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              113.35160729999997,
+              23.166610400000007
+            ],
+            [
+              113.3532,
+              23.166416762340106
+            ],
+            [
+              113.3532,
+              23.16511482387081
+            ],
+            [
+              113.35075853206696,
+              23.165114804953014
+            ],
+            [
+              113.35075850223438,
+              23.166760384201663
+            ],
+            [
+              113.35160729999997,
+              23.166610400000007
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "grid_id": "07-07",
+        "campus_area_m2": 40381,
+        "acquired_building_centroids": 4,
+        "mapped_green_fraction": 0.0,
+        "review_priority": "normal",
+        "meaning": "No mapped centroid is an inspection signal, not proof of missing buildings"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              113.35526350000004,
+              23.154600400000014
+            ],
+            [
+              113.35494130000002,
+              23.154471299999987
+            ],
+            [
+              113.3546167,
+              23.15438110000001
+            ],
+            [
+              113.3542583,
+              23.154391599999997
+            ],
+            [
+              113.3538738,
+              23.154456999999987
+            ],
+            [
+              113.3533144,
+              23.154551200000007
+            ],
+            [
+              113.3532,
+              23.15457555196444
+            ],
+            [
+              113.3532,
+              23.156085173542866
+            ],
+            [
+              113.35564130427213,
+              23.15608515462864
+            ],
+            [
+              113.3556412798874,
+              23.154739483180933
+            ],
+            [
+              113.35526350000004,
+              23.154600400000014
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "grid_id": "08-02",
+        "campus_area_m2": 43984,
+        "acquired_building_centroids": 3,
+        "mapped_green_fraction": 0.095,
+        "review_priority": "normal",
+        "meaning": "No mapped centroid is an inspection signal, not proof of missing buildings"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              113.3532,
+              23.156085173542866
+            ],
+            [
+              113.3532,
+              23.1583425870947
+            ],
+            [
+              113.35564134518154,
+              23.15834256817959
+            ],
+            [
+              113.35564130427213,
+              23.15608515462864
+            ],
+            [
+              113.3532,
+              23.156085173542866
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "grid_id": "08-03",
+        "campus_area_m2": 62500,
+        "acquired_building_centroids": 1,
+        "mapped_green_fraction": 0.919,
+        "review_priority": "normal",
+        "meaning": "No mapped centroid is an inspection signal, not proof of missing buildings"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              113.3532,
+              23.1583425870947
+            ],
+            [
+              113.3532,
+              23.1606
+            ],
+            [
+              113.35564138609482,
+              23.160599981083994
+            ],
+            [
+              113.35564134518154,
+              23.15834256817959
+            ],
+            [
+              113.3532,
+              23.1583425870947
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "grid_id": "08-04",
+        "campus_area_m2": 62500,
+        "acquired_building_centroids": 0,
+        "mapped_green_fraction": 0.993,
+        "review_priority": "normal",
+        "meaning": "No mapped centroid is an inspection signal, not proof of missing buildings"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              113.35564142615523,
+              23.16281012720577
+            ],
+            [
+              113.35564138609482,
+              23.160599981083994
+            ],
+            [
+              113.3532,
+              23.1606
+            ],
+            [
+              113.3532,
+              23.16285741225872
+            ],
+            [
+              113.35560581686035,
+              23.162857393889627
+            ],
+            [
+              113.35564142615523,
+              23.16281012720577
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "grid_id": "08-05",
+        "campus_area_m2": 62490,
+        "acquired_building_centroids": 6,
+        "mapped_green_fraction": 0.216,
+        "review_priority": "normal",
+        "meaning": "No mapped centroid is an inspection signal, not proof of missing buildings"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              113.3555512,
+              23.16423610000002
+            ],
+            [
+              113.35564144831893,
+              23.164032818460694
+            ],
+            [
+              113.35564143944924,
+              23.16354351627969
+            ],
+            [
+              113.35546890000003,
+              23.16337730000002
+            ],
+            [
+              113.35546900000001,
+              23.16303900000001
+            ],
+            [
+              113.35560581686035,
+              23.162857393889627
+            ],
+            [
+              113.3532,
+              23.16285741225872
+            ],
+            [
+              113.3532,
+              23.16511482387081
+            ],
+            [
+              113.3555599914055,
+              23.16511480619459
+            ],
+            [
+              113.3555512,
+              23.16423610000002
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "grid_id": "08-06",
+        "campus_area_m2": 60502,
+        "acquired_building_centroids": 6,
+        "mapped_green_fraction": 0.0,
+        "review_priority": "normal",
+        "meaning": "No mapped centroid is an inspection signal, not proof of missing buildings"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              113.3533025,
+              23.166404299999996
+            ],
+            [
+              113.35382700000001,
+              23.1663286
+            ],
+            [
+              113.35478600000002,
+              23.165986100000005
+            ],
+            [
+              113.35526460000003,
+              23.1657114
+            ],
+            [
+              113.3555613,
+              23.1652456
+            ],
+            [
+              113.3555599914055,
+              23.16511480619459
+            ],
+            [
+              113.3532,
+              23.16511482387081
+            ],
+            [
+              113.3532,
+              23.166416762340106
+            ],
+            [
+              113.3533025,
+              23.166404299999996
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "grid_id": "08-07",
+        "campus_area_m2": 25494,
+        "acquired_building_centroids": 0,
+        "mapped_green_fraction": 0.0,
+        "review_priority": "review_source_gap",
+        "meaning": "No mapped centroid is an inspection signal, not proof of missing buildings"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                113.3575718,
+                23.15476800000001
+              ],
+              [
+                113.35746580000001,
+                23.1549086
+              ],
+              [
+                113.3574712,
+                23.155071400000004
+              ],
+              [
+                113.3577113,
+                23.155486600000003
+              ],
+              [
+                113.35784740000003,
+                23.155771
+              ],
+              [
+                113.35790964705232,
+                23.15608510315117
+              ],
+              [
+                113.35808260854287,
+                23.156085097885974
+              ],
+              [
+                113.35808255642098,
+                23.154646921785798
+              ],
+              [
+                113.3575718,
+                23.15476800000001
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                113.35672790000002,
+                23.155892900000005
+              ],
+              [
+                113.35655500000003,
+                23.155544200000005
+              ],
+              [
+                113.35621110000002,
+                23.154850899999996
+              ],
+              [
+                113.35566550000003,
+                23.1547484
+              ],
+              [
+                113.3556412798874,
+                23.154739483180933
+              ],
+              [
+                113.35564130427213,
+                23.15608515462864
+              ],
+              [
+                113.35680966239757,
+                23.156085132192644
+              ],
+              [
+                113.35672790000002,
+                23.155892900000005
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "grid_id": "09-02",
+        "campus_area_m2": 18994,
+        "acquired_building_centroids": 0,
+        "mapped_green_fraction": 0.384,
+        "review_priority": "normal",
+        "meaning": "No mapped centroid is an inspection signal, not proof of missing buildings"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                113.35792120000004,
+                23.156143400000012
+              ],
+              [
+                113.3580826232937,
+                23.15649209490063
+              ],
+              [
+                113.35808260854287,
+                23.156085097885974
+              ],
+              [
+                113.35790964705232,
+                23.15608510315117
+              ],
+              [
+                113.35792120000004,
+                23.156143400000012
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                113.3575998,
+                23.157942800000015
+              ],
+              [
+                113.35680966239757,
+                23.156085132192644
+              ],
+              [
+                113.35564130427213,
+                23.15608515462864
+              ],
+              [
+                113.35564134518154,
+                23.15834256817959
+              ],
+              [
+                113.3577898698336,
+                23.15834252023701
+              ],
+              [
+                113.3575998,
+                23.157942800000015
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "grid_id": "09-03",
+        "campus_area_m2": 42676,
+        "acquired_building_centroids": 0,
+        "mapped_green_fraction": 0.969,
+        "review_priority": "normal",
+        "meaning": "No mapped centroid is an inspection signal, not proof of missing buildings"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              113.35794200000001,
+              23.1605286
+            ],
+            [
+              113.35800670000002,
+              23.160106699999996
+            ],
+            [
+              113.35802120000001,
+              23.15960570000001
+            ],
+            [
+              113.35797580000002,
+              23.159024900000002
+            ],
+            [
+              113.35789,
+              23.1587081
+            ],
+            [
+              113.35779200000003,
+              23.158347
+            ],
+            [
+              113.3577898698336,
+              23.15834252023701
+            ],
+            [
+              113.35564134518154,
+              23.15834256817959
+            ],
+            [
+              113.35564138609482,
+              23.160599981083994
+            ],
+            [
+              113.35791659100292,
+              23.16059992939865
+            ],
+            [
+              113.35794200000001,
+              23.1605286
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "grid_id": "09-04",
+        "campus_area_m2": 59369,
+        "acquired_building_centroids": 0,
+        "mapped_green_fraction": 0.988,
+        "review_priority": "normal",
+        "meaning": "No mapped centroid is an inspection signal, not proof of missing buildings"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              113.35569810000003,
+              23.162734899999993
+            ],
+            [
+              113.3565972,
+              23.162855
+            ],
+            [
+              113.35668340000004,
+              23.162366900000002
+            ],
+            [
+              113.35679960000002,
+              23.16210120000001
+            ],
+            [
+              113.3570296,
+              23.16187300000001
+            ],
+            [
+              113.3572334,
+              23.161750099999992
+            ],
+            [
+              113.357406,
+              23.161621800000002
+            ],
+            [
+              113.35764889999999,
+              23.161351400000008
+            ],
+            [
+              113.35791659100292,
+              23.16059992939865
+            ],
+            [
+              113.35564138609482,
+              23.160599981083994
+            ],
+            [
+              113.35564142615523,
+              23.16281012720577
+            ],
+            [
+              113.35569810000003,
+              23.162734899999993
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "grid_id": "09-05",
+        "campus_area_m2": 40023,
+        "acquired_building_centroids": 1,
+        "mapped_green_fraction": 0.578,
+        "review_priority": "normal",
+        "meaning": "No mapped centroid is an inspection signal, not proof of missing buildings"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              113.35891450000001,
+              23.154449699999994
+            ],
+            [
+              113.35808255642098,
+              23.154646921785798
+            ],
+            [
+              113.35808260854287,
+              23.156085097885974
+            ],
+            [
+              113.36052391281089,
+              23.156085003314853
+            ],
+            [
+              113.36052380116973,
+              23.154031334009755
+            ],
+            [
+              113.35891450000001,
+              23.154449699999994
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "grid_id": "10-02",
+        "campus_area_m2": 48165,
+        "acquired_building_centroids": 4,
+        "mapped_green_fraction": 0.188,
+        "review_priority": "normal",
+        "meaning": "No mapped centroid is an inspection signal, not proof of missing buildings"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              113.3595332,
+              23.156986000000007
+            ],
+            [
+              113.35961910000003,
+              23.156985600000002
+            ],
+            [
+              113.3605239615623,
+              23.15698174275732
+            ],
+            [
+              113.36052391281089,
+              23.156085003314853
+            ],
+            [
+              113.35808260854287,
+              23.156085097885974
+            ],
+            [
+              113.3580826232937,
+              23.15649209490063
+            ],
+            [
+              113.35874130000003,
+              23.157914899999998
+            ],
+            [
+              113.35949440000003,
+              23.157918800000008
+            ],
+            [
+              113.35952599999999,
+              23.157864900000007
+            ],
+            [
+              113.3595332,
+              23.156986000000007
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "grid_id": "10-03",
+        "campus_area_m2": 34855,
+        "acquired_building_centroids": 1,
+        "mapped_green_fraction": 0.0,
+        "review_priority": "normal",
+        "meaning": "No mapped centroid is an inspection signal, not proof of missing buildings"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              113.35960340000003,
+              23.162189199999993
+            ],
+            [
+              113.35961664891633,
+              23.162857281587765
+            ],
+            [
+              113.3605242810305,
+              23.16285724200661
+            ],
+            [
+              113.36052424329628,
+              23.16216332877225
+            ],
+            [
+              113.35960340000003,
+              23.162189199999993
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "grid_id": "10-05",
+        "campus_area_m2": 7061,
+        "acquired_building_centroids": 0,
+        "mapped_green_fraction": 0.0,
+        "review_priority": "normal",
+        "meaning": "No mapped centroid is an inspection signal, not proof of missing buildings"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              113.35961679999998,
+              23.1628649
+            ],
+            [
+              113.3594166,
+              23.1644603
+            ],
+            [
+              113.35948997567996,
+              23.165114698306457
+            ],
+            [
+              113.36052440379368,
+              23.16511465361067
+            ],
+            [
+              113.3605242810305,
+              23.16285724200661
+            ],
+            [
+              113.35961664891633,
+              23.162857281587765
+            ],
+            [
+              113.35961679999998,
+              23.1628649
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "grid_id": "10-06",
+        "campus_area_m2": 26257,
+        "acquired_building_centroids": 1,
+        "mapped_green_fraction": 0.0,
+        "review_priority": "normal",
+        "meaning": "No mapped centroid is an inspection signal, not proof of missing buildings"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              113.35953429999998,
+              23.165510000000005
+            ],
+            [
+              113.36034140000001,
+              23.165333900000004
+            ],
+            [
+              113.36052441416196,
+              23.165305299064
+            ],
+            [
+              113.36052440379368,
+              23.16511465361067
+            ],
+            [
+              113.35948997567996,
+              23.165114698306457
+            ],
+            [
+              113.35953429999998,
+              23.165510000000005
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "grid_id": "10-07",
+        "campus_area_m2": 3337,
+        "acquired_building_centroids": 0,
+        "mapped_green_fraction": 0.0,
+        "review_priority": "normal",
+        "meaning": "No mapped centroid is an inspection signal, not proof of missing buildings"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              113.36139266775366,
+              23.153827546339716
+            ],
+            [
+              113.36296505345268,
+              23.15382745673124
+            ],
+            [
+              113.36296502827085,
+              23.153480016182503
+            ],
+            [
+              113.36139266775366,
+              23.153827546339716
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "grid_id": "11-01",
+        "campus_area_m2": 3098,
+        "acquired_building_centroids": 0,
+        "mapped_green_fraction": 0.0,
+        "review_priority": "normal",
+        "meaning": "No mapped centroid is an inspection signal, not proof of missing buildings"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              113.3608255,
+              23.153952900000007
+            ],
+            [
+              113.36052380116973,
+              23.154031334009755
+            ],
+            [
+              113.36052391281089,
+              23.156085003314853
+            ],
+            [
+              113.36296521707479,
+              23.156084870915276
+            ],
+            [
+              113.36296505345268,
+              23.15382745673124
+            ],
+            [
+              113.36139266775366,
+              23.153827546339716
+            ],
+            [
+              113.3608255,
+              23.153952900000007
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "grid_id": "11-02",
+        "campus_area_m2": 61534,
+        "acquired_building_centroids": 10,
+        "mapped_green_fraction": 0.095,
+        "review_priority": "normal",
+        "meaning": "No mapped centroid is an inspection signal, not proof of missing buildings"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              113.36102609999999,
+              23.156979600000007
+            ],
+            [
+              113.36105000000002,
+              23.156368200000006
+            ],
+            [
+              113.3616932,
+              23.1561767
+            ],
+            [
+              113.36296522319783,
+              23.15616934351295
+            ],
+            [
+              113.36296521707479,
+              23.156084870915276
+            ],
+            [
+              113.36052391281089,
+              23.156085003314853
+            ],
+            [
+              113.3605239615623,
+              23.15698174275732
+            ],
+            [
+              113.36102609999999,
+              23.156979600000007
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "grid_id": "11-03",
+        "campus_area_m2": 7899,
+        "acquired_building_centroids": 1,
+        "mapped_green_fraction": 0.0,
+        "review_priority": "normal",
+        "meaning": "No mapped centroid is an inspection signal, not proof of missing buildings"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              113.3628957,
+              23.1606555
+            ],
+            [
+              113.3628196,
+              23.160675100000006
+            ],
+            [
+              113.3623274,
+              23.160753900000003
+            ],
+            [
+              113.36194350000002,
+              23.1609539
+            ],
+            [
+              113.360888,
+              23.1619652
+            ],
+            [
+              113.3608226,
+              23.162089
+            ],
+            [
+              113.3606783,
+              23.16215900000001
+            ],
+            [
+              113.36052424329628,
+              23.16216332877225
+            ],
+            [
+              113.3605242810305,
+              23.16285724200661
+            ],
+            [
+              113.36296570803427,
+              23.162857109588302
+            ],
+            [
+              113.36296554523118,
+              23.16061163680002
+            ],
+            [
+              113.3628957,
+              23.1606555
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "grid_id": "11-05",
+        "campus_area_m2": 44097,
+        "acquired_building_centroids": 10,
+        "mapped_green_fraction": 0.0,
+        "review_priority": "normal",
+        "meaning": "No mapped centroid is an inspection signal, not proof of missing buildings"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              113.3605242810305,
+              23.16285724200661
+            ],
+            [
+              113.36052440379368,
+              23.16511465361067
+            ],
+            [
+              113.3629658717185,
+              23.165114521186116
+            ],
+            [
+              113.36296570803427,
+              23.162857109588302
+            ],
+            [
+              113.3605242810305,
+              23.16285724200661
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "grid_id": "11-06",
+        "campus_area_m2": 62500,
+        "acquired_building_centroids": 2,
+        "mapped_green_fraction": 0.0,
+        "review_priority": "normal",
+        "meaning": "No mapped centroid is an inspection signal, not proof of missing buildings"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              113.36067989999997,
+              23.165280999999997
+            ],
+            [
+              113.3608317,
+              23.1653365
+            ],
+            [
+              113.3609835,
+              23.1654199
+            ],
+            [
+              113.36126499999999,
+              23.166114799999995
+            ],
+            [
+              113.3614224,
+              23.166541300000016
+            ],
+            [
+              113.36149410000002,
+              23.166612000000008
+            ],
+            [
+              113.3615886,
+              23.1666687
+            ],
+            [
+              113.3625112,
+              23.1668502
+            ],
+            [
+              113.36296600307728,
+              23.1669259683647
+            ],
+            [
+              113.3629658717185,
+              23.165114521186116
+            ],
+            [
+              113.36052440379368,
+              23.16511465361067
+            ],
+            [
+              113.36052441416196,
+              23.165305299064
+            ],
+            [
+              113.36067989999997,
+              23.165280999999997
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "grid_id": "11-07",
+        "campus_area_m2": 34531,
+        "acquired_building_centroids": 0,
+        "mapped_green_fraction": 0.051,
+        "review_priority": "review_source_gap",
+        "meaning": "No mapped centroid is an inspection signal, not proof of missing buildings"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              113.36387130000001,
+              23.153279699999995
+            ],
+            [
+              113.36296502827085,
+              23.153480016182503
+            ],
+            [
+              113.36296505345268,
+              23.15382745673124
+            ],
+            [
+              113.36412730737804,
+              23.153827380409222
+            ],
+            [
+              113.36387130000001,
+              23.153279699999995
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "grid_id": "12-01",
+        "campus_area_m2": 5395,
+        "acquired_building_centroids": 0,
+        "mapped_green_fraction": 0.0,
+        "review_priority": "normal",
+        "meaning": "No mapped centroid is an inspection signal, not proof of missing buildings"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              113.36335189999997,
+              23.1560479
+            ],
+            [
+              113.3639551,
+              23.156043400000012
+            ],
+            [
+              113.36408891699018,
+              23.156084797260313
+            ],
+            [
+              113.3654065213332,
+              23.156084700687266
+            ],
+            [
+              113.36540651589624,
+              23.15602469457894
+            ],
+            [
+              113.36439260000003,
+              23.15558920000001
+            ],
+            [
+              113.36435009999998,
+              23.154303999999996
+            ],
+            [
+              113.36412730737804,
+              23.153827380409222
+            ],
+            [
+              113.36296505345268,
+              23.15382745673124
+            ],
+            [
+              113.36296521707479,
+              23.156084870915276
+            ],
+            [
+              113.36335217895795,
+              23.156084846455904
+            ],
+            [
+              113.36335189999997,
+              23.1560479
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "grid_id": "12-02",
+        "campus_area_m2": 38298,
+        "acquired_building_centroids": 11,
+        "mapped_green_fraction": 0.0,
+        "review_priority": "normal",
+        "meaning": "No mapped centroid is an inspection signal, not proof of missing buildings"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                113.36335279999999,
+                23.1561671
+              ],
+              [
+                113.36335217895795,
+                23.156084846455904
+              ],
+              [
+                113.36296521707479,
+                23.156084870915276
+              ],
+              [
+                113.36296522319783,
+                23.15616934351295
+              ],
+              [
+                113.36335279999999,
+                23.1561671
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                113.3649365,
+                23.156347000000004
+              ],
+              [
+                113.3654065670138,
+                23.156588857724273
+              ],
+              [
+                113.3654065213332,
+                23.156084700687266
+              ],
+              [
+                113.36408891699018,
+                23.156084797260313
+              ],
+              [
+                113.3649365,
+                23.156347000000004
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "grid_id": "12-03",
+        "campus_area_m2": 3669,
+        "acquired_building_centroids": 1,
+        "mapped_green_fraction": 0.0,
+        "review_priority": "normal",
+        "meaning": "No mapped centroid is an inspection signal, not proof of missing buildings"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              113.36412980000001,
+              23.160176400000015
+            ],
+            [
+              113.3639885,
+              23.1600486
+            ],
+            [
+              113.3629871220245,
+              23.1605996960049
+            ],
+            [
+              113.364350952581,
+              23.16059960537871
+            ],
+            [
+              113.36412980000001,
+              23.160176400000015
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "grid_id": "12-04",
+        "campus_area_m2": 4440,
+        "acquired_building_centroids": 0,
+        "mapped_green_fraction": 0.0,
+        "review_priority": "normal",
+        "meaning": "No mapped centroid is an inspection signal, not proof of missing buildings"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                113.36489065969205,
+                23.162856978507676
+              ],
+              [
+                113.36540713503257,
+                23.162856939336194
+              ],
+              [
+                113.36540709887353,
+                23.162457974302082
+              ],
+              [
+                113.3652098,
+                23.1626273
+              ],
+              [
+                113.36489065969205,
+                23.162856978507676
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                113.36340659999999,
+                23.16285610000001
+              ],
+              [
+                113.363509,
+                23.162781500000005
+              ],
+              [
+                113.3636711,
+                23.16274230000001
+              ],
+              [
+                113.3641233,
+                23.1626756
+              ],
+              [
+                113.3642043,
+                23.162659999999992
+              ],
+              [
+                113.364273,
+                23.1625981
+              ],
+              [
+                113.3650319,
+                23.162024600000006
+              ],
+              [
+                113.36504899999998,
+                23.161973599999996
+              ],
+              [
+                113.36503619999999,
+                23.161910899999995
+              ],
+              [
+                113.364350952581,
+                23.16059960537871
+              ],
+              [
+                113.3629871220245,
+                23.1605996960049
+              ],
+              [
+                113.3629664,
+                23.1606111
+              ],
+              [
+                113.36296554523118,
+                23.16061163680002
+              ],
+              [
+                113.36296570803427,
+                23.162857109588302
+              ],
+              [
+                113.3634054298125,
+                23.162857081717895
+              ],
+              [
+                113.36340659999999,
+                23.16285610000001
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "grid_id": "12-05",
+        "campus_area_m2": 42969,
+        "acquired_building_centroids": 0,
+        "mapped_green_fraction": 0.004,
+        "review_priority": "review_source_gap",
+        "meaning": "No mapped centroid is an inspection signal, not proof of missing buildings"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              113.3641439,
+              23.1633944
+            ],
+            [
+              113.36354040000002,
+              23.163804299999992
+            ],
+            [
+              113.36324099999999,
+              23.1633914
+            ],
+            [
+              113.3630966,
+              23.163315600000008
+            ],
+            [
+              113.3632115,
+              23.163071700000003
+            ],
+            [
+              113.3633085,
+              23.16293840000001
+            ],
+            [
+              113.3634054298125,
+              23.162857081717895
+            ],
+            [
+              113.36296570803427,
+              23.162857109588302
+            ],
+            [
+              113.3629658717185,
+              23.165114521186116
+            ],
+            [
+              113.36540733963784,
+              23.16511435092598
+            ],
+            [
+              113.36540713503257,
+              23.162856939336194
+            ],
+            [
+              113.36489065969205,
+              23.162856978507676
+            ],
+            [
+              113.3641439,
+              23.1633944
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "grid_id": "12-06",
+        "campus_area_m2": 52462,
+        "acquired_building_centroids": 6,
+        "mapped_green_fraction": 0.0,
+        "review_priority": "normal",
+        "meaning": "No mapped centroid is an inspection signal, not proof of missing buildings"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              113.3629824,
+              23.1669287
+            ],
+            [
+              113.36341299999997,
+              23.166999299999997
+            ],
+            [
+              113.3637756,
+              23.1669749
+            ],
+            [
+              113.36450650000002,
+              23.166771600000004
+            ],
+            [
+              113.3652455,
+              23.1666465
+            ],
+            [
+              113.3654074746231,
+              23.16660352642601
+            ],
+            [
+              113.36540733963784,
+              23.16511435092598
+            ],
+            [
+              113.3629658717185,
+              23.165114521186116
+            ],
+            [
+              113.36296600307728,
+              23.1669259683647
+            ],
+            [
+              113.3629824,
+              23.1669287
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "grid_id": "12-07",
+        "campus_area_m2": 47785,
+        "acquired_building_centroids": 2,
+        "mapped_green_fraction": 0.196,
+        "review_priority": "normal",
+        "meaning": "No mapped centroid is an inspection signal, not proof of missing buildings"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              113.3656805,
+              23.156729800000008
+            ],
+            [
+              113.36629920000001,
+              23.1573167
+            ],
+            [
+              113.36652660000001,
+              23.15715120000001
+            ],
+            [
+              113.3669725,
+              23.1568267
+            ],
+            [
+              113.36701310000001,
+              23.1567542
+            ],
+            [
+              113.36696390000002,
+              23.15669360000001
+            ],
+            [
+              113.36554619813181,
+              23.15608468980377
+            ],
+            [
+              113.3654065213332,
+              23.156084700687266
+            ],
+            [
+              113.3654065670138,
+              23.156588857724273
+            ],
+            [
+              113.3656805,
+              23.156729800000008
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "grid_id": "13-03",
+        "campus_area_m2": 10981,
+        "acquired_building_centroids": 2,
+        "mapped_green_fraction": 0.0,
+        "review_priority": "normal",
+        "meaning": "No mapped centroid is an inspection signal, not proof of missing buildings"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              113.3672508,
+              23.162231199999994
+            ],
+            [
+              113.3669724,
+              23.161701800000003
+            ],
+            [
+              113.3666551,
+              23.1613869
+            ],
+            [
+              113.36540709887353,
+              23.162457974302082
+            ],
+            [
+              113.36540713503257,
+              23.162856939336194
+            ],
+            [
+              113.36757966329208,
+              23.162856756022894
+            ],
+            [
+              113.3672508,
+              23.162231199999994
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "grid_id": "13-05",
+        "campus_area_m2": 21925,
+        "acquired_building_centroids": 2,
+        "mapped_green_fraction": 0.0,
+        "review_priority": "normal",
+        "meaning": "No mapped centroid is an inspection signal, not proof of missing buildings"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              113.36784878397815,
+              23.164897425521296
+            ],
+            [
+              113.36784864366854,
+              23.16360740929034
+            ],
+            [
+              113.36759940000002,
+              23.163091499999993
+            ],
+            [
+              113.3676648,
+              23.1630187
+            ],
+            [
+              113.36757966329208,
+              23.162856756022894
+            ],
+            [
+              113.36540713503257,
+              23.162856939336194
+            ],
+            [
+              113.36540733963784,
+              23.16511435092598
+            ],
+            [
+              113.36762200741501,
+              23.165114163755415
+            ],
+            [
+              113.36784878397815,
+              23.164897425521296
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "grid_id": "13-06",
+        "campus_area_m2": 60898,
+        "acquired_building_centroids": 10,
+        "mapped_green_fraction": 0.0,
+        "review_priority": "normal",
+        "meaning": "No mapped centroid is an inspection signal, not proof of missing buildings"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              113.36563409999998,
+              23.1665434
+            ],
+            [
+              113.3661225,
+              23.166494299999993
+            ],
+            [
+              113.36622929999999,
+              23.16644519999999
+            ],
+            [
+              113.36762200741501,
+              23.165114163755415
+            ],
+            [
+              113.36540733963784,
+              23.16511435092598
+            ],
+            [
+              113.3654074746231,
+              23.16660352642601
+            ],
+            [
+              113.36563409999998,
+              23.1665434
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "grid_id": "13-07",
+        "campus_area_m2": 23682,
+        "acquired_building_centroids": 0,
+        "mapped_green_fraction": 0.0,
+        "review_priority": "review_source_gap",
+        "meaning": "No mapped centroid is an inspection signal, not proof of missing buildings"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              113.36818069999998,
+              23.16458020000001
+            ],
+            [
+              113.3682341,
+              23.164511200000003
+            ],
+            [
+              113.3682519,
+              23.1644421
+            ],
+            [
+              113.36784864366854,
+              23.16360740929034
+            ],
+            [
+              113.36784878397815,
+              23.164897425521296
+            ],
+            [
+              113.36818069999998,
+              23.16458020000001
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "grid_id": "14-06",
+        "campus_area_m2": 3095,
+        "acquired_building_centroids": 0,
+        "mapped_green_fraction": 0.0,
+        "review_priority": "normal",
+        "meaning": "No mapped centroid is an inspection signal, not proof of missing buildings"
+      }
+    }
+  ]
+}
