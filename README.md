@@ -14,7 +14,7 @@ npm.cmd run dev
 
 打开 `http://127.0.0.1:8782/`。`npm.cmd run build` 生成静态站点到 `three-campus/dist/`，也可以用 `npm.cmd run preview` 验证构建。仓库中的 `three-campus/public/data/` 含已审计的 GLB、压缩场景数据及开放地图数据许可，可独立运行当前沙盘。
 
-Blender、QGIS、建筑处理与发布脚本见 `three-campus/scripts/` 和 [Three.js 工程说明](three-campus/README.md)。完整重建需使用本地归档的 GIS 项目、Blender 原生工程和参考原图。发布时只纳入获准共享且场景需要的资源。
+Blender、QGIS、建筑处理与发布脚本见 `three-campus/scripts/` 和 [Three.js 工程说明](three-campus/README.md)。第三阶段的 Blender 批处理、导出和校验脚本也保存在 `scripts/phase3/`。完整重建需使用本地归档的 GIS 项目、Blender 原生工程和参考原图。发布时只纳入获准共享且场景需要的资源。
 
 ## 更新 GitHub
 
