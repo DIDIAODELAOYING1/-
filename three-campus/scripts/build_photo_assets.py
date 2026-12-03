@@ -167,7 +167,7 @@ def history(s):
 def admin(s, phase7=False):
     m=Building()
     w,d,h=s['width'],s['depth'],s['height']
-    m.outline(s,-4,10,'brick_red')
+    m.outline(s,0 if phase7 else -4,10,'brick_red')
     front=-d/2
     m.box(0,d*.10,16.6,w*.57,d*.66,28.8,'brick_red')
     if phase7:
@@ -190,8 +190,11 @@ def admin(s, phase7=False):
         m.box(w*.425*sign,front+5.3,5,w*.155,d*.25,10,'brick_red')
         m.tile_roof(w*.425*sign,front+5.3,10,w*.177,d*.29,2.9)
         m.box(w*.425*sign,front+5.3-d*.125-.08,5.6,w*.105,.23,4.6,'cream')
-    for sign in (-1,1):
-        m.facade(w*.245*sign,front-.075,w*.23,3,2.45,2.1,6,False)
+    if phase7:
+        m.mapped_facades(s,3,2.45,2.1,axis='south')
+    else:
+        for sign in (-1,1):
+            m.facade(w*.245*sign,front-.075,w*.23,3,2.45,2.1,6,False)
     m.steps(0,front-10,1.47,w*.58,8,10)
     m.box(0,front+.2,3.7,w*.245,7,5.9,'brick_red')
     m.tile_roof(0,front-.8,7.5,w*.283,9,2.55)
