@@ -1,8 +1,40 @@
-# SC AU 3D CAMPUS - 第一阶段
+# SC AU 3D CAMPUS
+
+华南农业大学五山校区的3D地图。当前展示入口为 [五山校园沙盘](https://scau-wushan-3d-campus.pages.dev/)。
+
+## 运行当前 Three.js 版
+
+从仓库根目录执行以下命令。沙盘包含三个校园地块和 669 条建筑记录，默认加载第七阶段，并保留建筑搜索、参考视角与各建筑的资料来源。
+
+```powershell
+Set-Location .\three-campus
+npm.cmd ci
+npm.cmd run dev
+```
+
+打开 `http://127.0.0.1:8782/`。`npm.cmd run build` 生成静态站点到 `three-campus/dist/`，也可以用 `npm.cmd run preview` 验证构建。仓库中的 `three-campus/public/data/` 含已审计的 GLB、压缩场景数据及开放地图数据许可，可独立运行当前沙盘。
+
+Blender、QGIS、建筑处理与发布脚本见 `three-campus/scripts/` 和 [Three.js 工程说明](three-campus/README.md)。完整重建需使用本地归档的 GIS 项目、Blender 原生工程和参考原图。发布时只纳入获准共享且场景需要的资源。
+
+## 更新 GitHub
+
+在仓库根目录修改项目后，检查 `git status --short`，按明确路径暂存需要的文件，再提交和推送。
+
+```powershell
+git status --short
+git add -- README.md
+git diff --cached --stat
+git commit -m "说明修改内容"
+git push
+```
+
+三维资源变化时，先按 Three.js 工程说明生成和审计公开产物。将审核通过的文件同步到项目中的 `three-campus/public/data/`，新文件需要通过确切路径加入 Git。原始场景 `.json` 可能内嵌照片，不能作为公开资源整体加入；本机密钥、Blender 工程原件、私有参考图和临时导出均单独保存。
+
+## 第一阶段 CesiumJS 归档
 
 这是以真实 OSM 数据构建的五山校部三维轮廓首版，覆盖 OSM 关系 12384400 的全部三个地块。**它还不能认定为现实校园的完整复原**：OSM 边界面积为 2.559 km²，官网公布的五山校部面积为 2.930 km²；真实边界及建筑总量仍待学校 GIS 或测绘数据核实。
 
-## 直接运行
+### 直接运行
 
 Windows 安装 Python 3 后，双击 `start.bat`，浏览器打开 http://localhost:8765 。也可在项目目录执行：
 

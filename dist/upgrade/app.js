@@ -6,7 +6,8 @@
  try{
   if(!C)throw new Error('CesiumJS 未能加载');
   const manifest=await fetch('data/manifest.json').then(r=>{if(!r.ok)throw Error(r.status);return r.json()});window.campusManifest=manifest;
-  const s=manifest.stats;$('buildingCount').textContent=s.buildings;
+  const blenderCampus=await window.loadBlenderCampusIndex();
+  const s=manifest.stats;$('buildingCount').textContent=blenderCampus?.building_count??s.buildings;
   C.Ion.defaultAccessToken=''; window.campusTilesets={}; window.campusQA.tileLoads=[]; window.campusQA.tileFailures=[];
   const mobile=matchMedia('(max-width:760px)').matches;document.body.classList.toggle('mobile',mobile); C.RequestScheduler.maximumRequestsPerServer=mobile?4:8;
   const viewer=new C.Viewer('cesiumContainer',{animation:false,timeline:false,baseLayerPicker:false,baseLayer:false,geocoder:false,homeButton:false,sceneModePicker:false,navigationHelpButton:false,fullscreenButton:false,selectionIndicator:false,infoBox:false,skyBox:false,skyAtmosphere:false,globe:false,shadows:false,requestRenderMode:true,maximumRenderTimeChange:Infinity,msaaSamples:mobile?1:4,contextOptions:{webgl:{alpha:true,antialias:!mobile,preserveDrawingBuffer:true}}});
@@ -32,7 +33,7 @@
    label.querySelector('input').addEventListener('change',e=>{for(const m of layerModels[key]||[])m.show=e.target.checked;scene.requestRender()});$('layerControls').append(label);
   }
   let currentMode='oblique';
-  function setView(mode,duration=1){currentMode=mode;window.campusQA.mode=mode;const pitch=mode==='top'?-Math.PI/2:C.Math.toRadians(-48);const heading=mode==='top'?0:C.Math.toRadians(-20);
+  function setView(mode,duration=1){currentMode=mode;window.campusQA.mode=mode;const pitch=mode==='top'?-Math.PI/2:C.Math.toRadians(-45);const heading=mode==='top'?0:C.Math.toRadians(-20);
    // Offset the camera target to leave a clear margin for the desktop layer panel.
    const target=mobile?bs:new C.BoundingSphere(C.Cartesian3.fromDegrees(manifest.origin[0]-.0024,manifest.origin[1],35),1850);
    viewer.camera.flyToBoundingSphere(target,{duration,offset:new C.HeadingPitchRange(heading,pitch,mobile?6100:4200)});
@@ -49,14 +50,18 @@
   let completed=0; const total=manifest.tilesets.length;
   const bodyLight=C.Cartesian3.normalize(C.Matrix4.multiplyByPointAsVector(matrix,new C.Cartesian3(-.5,-.35,1),new C.Cartesian3()),new C.Cartesian3());
   const bodyShader=new C.CustomShader({lightingModel:C.LightingModel.UNLIT,uniforms:{u_lightWC:{type:C.UniformType.VEC3,value:bodyLight}},fragmentShaderText:'void fragmentMain(FragmentInput fsInput, inout czm_modelMaterial material) { vec3 n = normalize(czm_inverseViewRotation * fsInput.attributes.normalEC); float light = max(dot(n, u_lightWC), 0.0); material.diffuse = vec3(0.90, 0.92, 0.91) * (0.45 + 0.55 * light); }'});
+  const whiteModelShader=new C.CustomShader({lightingModel:C.LightingModel.UNLIT,uniforms:{u_lightWC:{type:C.UniformType.VEC3,value:bodyLight}},fragmentShaderText:'void fragmentMain(FragmentInput fsInput, inout czm_modelMaterial material) { vec3 n = normalize(czm_inverseViewRotation * fsInput.attributes.normalEC); float light = max(dot(n, u_lightWC), 0.0); material.diffuse *= 0.54 + 0.46 * light; }'});
   setView('oblique',0);
   await Promise.all(manifest.tilesets.map(async l=>{
-   const tileset=await C.Cesium3DTileset.fromUrl(l.url,{
+   const isBlender=l.layer==='buildings'&&Boolean(blenderCampus);
+   const url=isBlender?'blender-assets/tileset.json':l.url;
+   const tileset=await C.Cesium3DTileset.fromUrl(url,{
     maximumScreenSpaceError:mobile?10:4,cacheBytes:mobile?8*1024*1024:32*1024*1024,
     maximumCacheOverflowBytes:mobile?4*1024*1024:16*1024*1024,
     dynamicScreenSpaceError:false,foveatedScreenSpaceError:true,foveatedTimeDelay:.15,
     modelUpAxis:C.Axis.Y,modelForwardAxis:C.Axis.X,
-    shadows:C.ShadowMode.DISABLED,customShader:l.layer==='buildings'?bodyShader:undefined,
+    shadows:C.ShadowMode.DISABLED,customShader:l.layer==='buildings'?(isBlender?whiteModelShader:bodyShader):undefined,
+    ...(isBlender?{featureIdLabel:'building'}:{}),
     imageBasedLighting:new C.ImageBasedLighting({imageBasedLightingFactor:new C.Cartesian2(.45,0)})
    });
    tileset.tileLoad.addEventListener(tile=>{
@@ -69,6 +74,7 @@
    window.campusQA.loadedLayers.push(l.layer);completed++;$('progressBar').style.width=`${completed/total*100}%`;
    $('loadingText').textContent=`正在调度校园瓦片 ${completed} / ${total}`;scene.requestRender();
   }));
+  if(blenderCampus)window.attachBlenderCampus(viewer,window.campusTilesets.buildings,blenderCampus);
   const initTime=performance.now();
   await new Promise((resolve,reject)=>{const check=()=>{scene.requestRender();if(errors.length){reject(Error(errors.join('; ')));return;}if(Object.values(window.campusTilesets).every(t=>t.allTilesLoaded)&&window.campusQA.tileLoads.length>0){resolve();return;}if(performance.now()-initTime>90000){reject(Error('首屏瓦片加载超时'));return;}setTimeout(check,150)};check()});
   const updateQA=()=>{window.campusQA.selected=Object.fromEntries(Object.entries(window.campusTilesets).map(([k,t])=>[k,(t._selectedTiles||[]).map(x=>x._contentResource?.url||'')]));window.campusQA.geometryMemoryBytes=Object.values(window.campusTilesets).reduce((n,t)=>n+t.totalMemoryUsageInBytes,0)};
@@ -76,8 +82,9 @@
   // Tree LOD: vegetation placeholders are hidden at long range; true polygons remain visible.
   scene.preRender.addEventListener(()=>{const range=C.Cartesian3.distance(viewer.camera.positionWC,center);const checked=document.querySelector('[data-layer="trees"]').checked;for(const m of layerModels.trees||[])m.show=checked&&range<9000;document.querySelector('.north-arrow').style.transform=`rotate(${-viewer.camera.heading}rad)`;const w=scene.canvas.clientWidth,h=scene.canvas.clientHeight,p1=viewer.camera.getPickRay(new C.Cartesian2(w*.75,h*.75)),p2=viewer.camera.getPickRay(new C.Cartesian2(w*.75+100,h*.75));const plane=C.Plane.fromPointNormal(center,C.Cartesian3.normalize(center,new C.Cartesian3()));const a=C.IntersectionTests.rayPlane(p1,plane),b=C.IntersectionTests.rayPlane(p2,plane);if(a&&b){const metres=C.Cartesian3.distance(a,b);const el=document.querySelector('.scale-line');el.textContent=metres>=1000?(metres/1000).toFixed(1)+' km':Math.round(metres/10)*10+' m'}});
   scene.renderError.addEventListener((scene,error)=>fail(error));
-  $('statusText').textContent=`${s.buildings} 栋建筑 · 自动 LOD`;$('loading').style.opacity=0;setTimeout(()=>$('loading').style.display='none',450);
-  window.campusQA.ready=true;window.campusQA.primitiveCount=scene.primitives.length;window.campusQA.buildings=s.buildings;window.campusQA.triangles=s.triangles_full_scene;window.campusQA.tileStreaming=true;window.campusQA.buildingCells=manifest.integration.building_cells;
+  const count=blenderCampus?.building_count??s.buildings;
+  $('statusText').textContent=`${count} 栋建筑 · 自动 LOD`;$('loading').style.opacity=0;setTimeout(()=>$('loading').style.display='none',450);
+  window.campusQA.ready=true;window.campusQA.primitiveCount=scene.primitives.length;window.campusQA.buildings=count;window.campusQA.triangles=s.triangles_full_scene;window.campusQA.tileStreaming=true;window.campusQA.buildingCells=manifest.integration.building_cells;window.campusQA.buildingEngine=blenderCampus?'Blender 5.3.0':'阶段二基线';
   if(mobile)$('collapseButton').click();scene.requestRender();
  }catch(e){fail(e)}
 })();

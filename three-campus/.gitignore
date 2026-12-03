@@ -1,5 +1,4 @@
-node_modules/
-dist/
-__pycache__/
-/public/data/
-.env*
+/dist/
+# Local scene JSON can embed reference photographs. Add reviewed GLB and gzip
+# resources by path when refreshing the shared deployment snapshot.
+/public/data/*

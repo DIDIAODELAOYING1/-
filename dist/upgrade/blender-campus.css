@@ -1,0 +1,31 @@
+.building-search, .building-details {
+  background: #f7fbf8;
+  color: #183d34;
+  border: 1px solid #c3d6cd;
+  border-radius: 9px;
+  box-shadow: 0 8px 30px #102b2524;
+  font-size: 14px;
+}
+.building-search { padding: 1rem; width: min(28rem, calc(100vw - 2rem)); max-height: 76vh; }
+.building-search::backdrop { background: #102b2560; }
+.building-card-heading { display: flex; align-items: flex-start; justify-content: space-between; gap: .6rem; }
+.building-card-heading h2 { margin: .15rem 0 .65rem; font-size: 1.1rem; line-height: 1.4; }
+.building-close { flex: none; min-width: 34px; min-height: 34px; border: 1px solid #bbcfc5; border-radius: 4px; background: #fff; color: inherit; font-size: 1.2rem; cursor: pointer; }
+.building-search label { display: block; margin-bottom: .35rem; }
+.building-search input { width: 100%; min-height: 40px; color: inherit; background: #fff; padding: .45rem .6rem; border: 1px solid #91ada0; border-radius: 4px; font-size: 1rem; }
+.building-search ul { list-style: none; margin: 0; padding: 0; max-height: 45vh; overflow: auto; }
+.building-search li + li { margin-top: 4px; }
+.building-search li button { display: block; width: 100%; padding: .55rem .65rem; text-align: left; color: inherit; background: #e6f1ea; border: 0; border-radius: 4px; cursor: pointer; }
+.building-search li button:hover, .building-search li button:focus-visible { background: #d3e8db; }
+.building-search li small { display: block; overflow-wrap: anywhere; margin-top: .15rem; }
+.building-details { position: absolute; z-index: 5; right: 73px; top: 80px; width: min(300px, calc(100vw - 2rem)); padding: .85rem; }
+.building-details[hidden] { display: none; }
+.building-details dl { display: grid; grid-template-columns: auto 1fr; gap: .3rem .65rem; margin: 0 0 .7rem; }
+.building-details dt { color: #497267; }
+.building-details dd { margin: 0; overflow-wrap: anywhere; }
+.building-detail-actions { display: flex; justify-content: space-between; align-items: center; gap: .5rem; }
+.building-detail-actions button { background: #235b4d; color: #fff; border: 0; border-radius: 4px; padding: .4rem .55rem; cursor: pointer; }
+.building-detail-actions a { color: #175747; text-underline-offset: .18em; }
+@media (max-width: 760px) {
+  .building-details { top: auto; right: 12px; bottom: 121px; max-height: 38vh; overflow: auto; }
+}

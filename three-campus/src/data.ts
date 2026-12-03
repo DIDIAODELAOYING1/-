@@ -88,14 +88,22 @@ export interface CampusData {
 export const DATA_URL = import.meta.env.BASE_URL + 'data/'
 export const PUBLIC_SITE = import.meta.env.MODE === 'public-deploy'
 
-export async function loadCampus(name: string, signal: AbortSignal): Promise<CampusData> {
-  const response = await fetch(DATA_URL + name + (PUBLIC_SITE ? '.gz' : ''), { signal })
+export async function loadCampus(name: string, signal: AbortSignal): Promise<{ data: CampusData; shared: boolean }> {
+  if (!PUBLIC_SITE) {
+    const local = await fetch(DATA_URL + name, { signal })
+    if (local.ok && local.headers.get('content-type')?.includes('application/json')) {
+      return { data: await local.json() as CampusData, shared: false }
+    }
+    if (!local.ok && local.status !== 404) throw new Error(`校园数据载入失败 · HTTP ${local.status}`)
+  }
+  const response = await fetch(DATA_URL + name + '.gz', { signal })
   if (!response.ok) throw new Error(`校园数据载入失败 · HTTP ${response.status}`)
-  if (!PUBLIC_SITE) return response.json() as Promise<CampusData>
   const body = await response.arrayBuffer()
   const magic = new Uint8Array(body, 0, Math.min(2, body.byteLength))
-  if (magic[0] !== 0x1f || magic[1] !== 0x8b) return JSON.parse(new TextDecoder().decode(body)) as CampusData
-  return new Response(new Blob([body]).stream().pipeThrough(new DecompressionStream('gzip'))).json() as Promise<CampusData>
+  const json = magic[0] === 0x1f && magic[1] === 0x8b
+    ? new Response(new Blob([body]).stream().pipeThrough(new DecompressionStream('gzip')))
+    : new Response(body)
+  return { data: await json.json() as CampusData, shared: true }
 }
 
 export const LAYERS = [

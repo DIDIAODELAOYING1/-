@@ -99,6 +99,7 @@ declare global {
 
 function App() {
   const [data, setData] = useState<CampusData>()
+  const [sharedScene, setSharedScene] = useState(PUBLIC_SITE)
   const [error, setError] = useState('')
   const [ready, setReady] = useState(false)
   const [selected, setSelected] = useState(initialId)
@@ -126,7 +127,12 @@ function App() {
     const controller = new AbortController()
     const viewFile = pilotView ? 'campus.json' : baselineView ? 'full-campus.json' : photoView ? 'photo-campus.json' : 'phase7-campus.json'
     loadCampus(viewFile, controller.signal)
-      .then(setData)
+      .then(result => {
+        if (!controller.signal.aborted) {
+          setSharedScene(result.shared)
+          setData(result.data)
+        }
+      })
       .catch((reason: unknown) => {
         if (!controller.signal.aborted) setError(String(reason))
       })
@@ -270,7 +276,7 @@ function App() {
             <span className="touch-gestures"><Icon name="hand" size={15}/> 单指旋转 · 双指缩放和平移</span>
           </div>
         </div>}
-        {PUBLIC_SITE && <div className="map-attribution">
+        {sharedScene && <div className="map-attribution">
           <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noreferrer">© OpenStreetMap contributors</a>
           {' · '}<a href="https://docs.overturemaps.org/attribution/" target="_blank" rel="noreferrer">Overture Maps</a>
           {' · '}<a href={DATA_URL + 'open-campus-data.zip'} download>开放地图数据</a>
@@ -281,7 +287,7 @@ function App() {
           <div className="explorer-title"><span><Icon name="stack" size={18}/></span><h2>建筑导览</h2>
             <span className="entry-count">{data?.buildings.length ?? '—'} 栋</span></div>
           {data?.photo_views && <div className="photo-controls">
-            <label htmlFor="photo-view">{PUBLIC_SITE ? '实景参考视角' : '实景照片视角'}</label>
+            <label htmlFor="photo-view">{sharedScene ? '实景参考视角' : '实景照片视角'}</label>
             <select id="photo-view" value={photo?.id ?? ''} disabled={!ready}
               onChange={event => showPhoto(event.currentTarget.value)}>
               <option value="">全校沙盘</option>
@@ -335,7 +341,7 @@ function App() {
     <dialog ref={info} aria-labelledby="data-heading" className="data-dialog">
       <div className="dialog-top"><h2 id="data-heading">数据说明</h2>
         <button type="button" className="icon-button" aria-label="关闭数据说明" onClick={() => info.current?.close()}><Icon name="close"/></button></div>
-      {PUBLIC_SITE && <p>校园数字沙盘为独立建模项目。地图数据按 ODbL 许可提供，校园开放和通行信息以学校发布为准。<a href={DATA_URL + 'data-notice.txt'}>查看地图数据来源与许可</a></p>}
+      {sharedScene && <p>校园数字沙盘为独立建模项目。地图数据按 ODbL 许可提供，校园开放和通行信息以学校发布为准。<a href={DATA_URL + 'data-notice.txt'}>查看地图数据来源与许可</a></p>}
       <p>{pilotView ? '试点沿用 OpenStreetMap 校园图层、第三阶段 Blender 模型及 SRTM 地形。' : '全校视图包含三个公开地块、669 栋有效建筑和既有道路、水系、绿地、广场及运动场。'}
         源经纬度使用 WGS84，局部米制坐标沿用既有 AEQD、ENU 基准。</p>
       {data?.display_extent_m2 && <p>校园边界外另加展示范围，使用存档 OpenStreetMap 的道路几何。南门、西南门和农林讲习所根据用户标注落位，照片相机按构图估算。</p>}
