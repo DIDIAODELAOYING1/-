@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react'
 import { createRoot } from 'react-dom/client'
 import { createCampusScene } from './campusScene'
-import { DATA_URL, LAYERS, type Building, type CampusData, type LayerVisibility, type PhotoView } from './data'
+import { DATA_URL, LAYERS, PUBLIC_SITE, loadCampus, type Building, type CampusData, type LayerVisibility, type PhotoView } from './data'
 import './style.css'
 
 type Scene = Awaited<ReturnType<typeof createCampusScene>>
@@ -125,11 +125,7 @@ function App() {
   useEffect(() => {
     const controller = new AbortController()
     const viewFile = pilotView ? 'campus.json' : baselineView ? 'full-campus.json' : photoView ? 'photo-campus.json' : 'phase7-campus.json'
-    fetch(DATA_URL + viewFile, { signal: controller.signal })
-      .then(response => {
-        if (!response.ok) throw new Error(`校园数据载入失败 · HTTP ${response.status}`)
-        return response.json() as Promise<CampusData>
-      })
+    loadCampus(viewFile, controller.signal)
       .then(setData)
       .catch((reason: unknown) => {
         if (!controller.signal.aborted) setError(String(reason))
@@ -274,20 +270,25 @@ function App() {
             <span className="touch-gestures"><Icon name="hand" size={15}/> 单指旋转 · 双指缩放和平移</span>
           </div>
         </div>}
+        {PUBLIC_SITE && <div className="map-attribution">
+          <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noreferrer">© OpenStreetMap contributors</a>
+          {' · '}<a href="https://docs.overturemaps.org/attribution/" target="_blank" rel="noreferrer">Overture Maps</a>
+          {' · '}<a href={DATA_URL + 'open-campus-data.zip'} download>开放地图数据</a>
+        </div>}
       </section>
       <aside className="explorer" aria-label="建筑浏览">
         <div className="explorer-head">
           <div className="explorer-title"><span><Icon name="stack" size={18}/></span><h2>建筑导览</h2>
             <span className="entry-count">{data?.buildings.length ?? '—'} 栋</span></div>
           {data?.photo_views && <div className="photo-controls">
-            <label htmlFor="photo-view">实景照片视角</label>
+            <label htmlFor="photo-view">{PUBLIC_SITE ? '实景参考视角' : '实景照片视角'}</label>
             <select id="photo-view" value={photo?.id ?? ''} disabled={!ready}
               onChange={event => showPhoto(event.currentTarget.value)}>
               <option value="">全校沙盘</option>
               {data.photo_views.map(view => <option key={view.id} value={view.id}>{view.id} · {view.title}</option>)}
             </select>
             {photo && <figure>
-              <img src={photo.thumbnail} alt={photo.title + '原始参考照片'}/>
+              {photo.thumbnail && <img src={photo.thumbnail} alt={photo.title + '原始参考照片'}/>}
               <figcaption>{photo.confidence}</figcaption>
             </figure>}
           </div>}
@@ -334,6 +335,7 @@ function App() {
     <dialog ref={info} aria-labelledby="data-heading" className="data-dialog">
       <div className="dialog-top"><h2 id="data-heading">数据说明</h2>
         <button type="button" className="icon-button" aria-label="关闭数据说明" onClick={() => info.current?.close()}><Icon name="close"/></button></div>
+      {PUBLIC_SITE && <p>校园数字沙盘为独立建模项目。地图数据按 ODbL 许可提供，校园开放和通行信息以学校发布为准。<a href={DATA_URL + 'data-notice.txt'}>查看地图数据来源与许可</a></p>}
       <p>{pilotView ? '试点沿用 OpenStreetMap 校园图层、第三阶段 Blender 模型及 SRTM 地形。' : '全校视图包含三个公开地块、669 栋有效建筑和既有道路、水系、绿地、广场及运动场。'}
         源经纬度使用 WGS84，局部米制坐标沿用既有 AEQD、ENU 基准。</p>
       {data?.display_extent_m2 && <p>校园边界外另加展示范围，使用存档 OpenStreetMap 的道路几何。南门、西南门和农林讲习所根据用户标注落位，照片相机按构图估算。</p>}

@@ -54,7 +54,7 @@ export interface PhotoView {
   fov: number
   aspect: number
   confidence: string
-  thumbnail: string
+  thumbnail?: string
 }
 
 export interface CampusData {
@@ -86,6 +86,17 @@ export interface CampusData {
 }
 
 export const DATA_URL = import.meta.env.BASE_URL + 'data/'
+export const PUBLIC_SITE = import.meta.env.MODE === 'public-deploy'
+
+export async function loadCampus(name: string, signal: AbortSignal): Promise<CampusData> {
+  const response = await fetch(DATA_URL + name + (PUBLIC_SITE ? '.gz' : ''), { signal })
+  if (!response.ok) throw new Error(`校园数据载入失败 · HTTP ${response.status}`)
+  if (!PUBLIC_SITE) return response.json() as Promise<CampusData>
+  const body = await response.arrayBuffer()
+  const magic = new Uint8Array(body, 0, Math.min(2, body.byteLength))
+  if (magic[0] !== 0x1f || magic[1] !== 0x8b) return JSON.parse(new TextDecoder().decode(body)) as CampusData
+  return new Response(new Blob([body]).stream().pipeThrough(new DecompressionStream('gzip'))).json() as Promise<CampusData>
+}
 
 export const LAYERS = [
   { key: 'roads', name: '道路', color: '#a09e94' },

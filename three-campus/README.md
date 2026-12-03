@@ -24,6 +24,34 @@ Pop-Location
 
 Git 提交只包含代码、运行说明和依赖清单。`public/data`、离线网页、私有图片、模型交付和凭据均通过本地交付目录管理。
 
+## 公开版构建与更新
+
+从 Codex 工作区根目录运行以下命令。每次使用一个新的构建目录。
+
+```powershell
+$release = Join-Path (Get-Location) 'work/publication/release-next'
+$audit = Join-Path (Get-Location) 'outputs/publication/资源审计.json'
+$releasePython = '.\work\upgrade-env\Scripts\python.exe'
+$scripts = '.\work\campus-site\three-campus\scripts'
+Push-Location '.\work\campus-site\three-campus'
+try {
+    & 'D:\npm.cmd' run build -- --mode public-deploy --outDir $release
+    if ($LASTEXITCODE -ne 0) { throw '前端构建失败' }
+} finally {
+    Pop-Location
+}
+& $releasePython "$scripts/prepare_public_release.py" $release $audit
+if ($LASTEXITCODE -ne 0) { throw '发布资源审计失败' }
+```
+
+公开版脚本依据场景索引复制 GLB 并无损压缩场景数据。它会剥离相机数据中的原图缩略图，检查模型资源、路径和凭据，并打包带署名与许可说明的可公开地图数据。将构建目录的内容提交给托管平台。通过 Cloudflare Pages Direct Upload 发布时，上传以 `index.html` 所在目录为根的 ZIP。若要用私有 GitHub 仓库自动部署，在 Cloudflare Pages 创建具有官方 GitHub 授权的 Git 集成项目，并在构建环境中提供已审核的发布资源。生产构建依赖原工作区的地理数据与模型，只有代码的仓库无法生成完整发布包。
+
+用无登录桌面浏览器重新核验公开网址。检查脚本默认使用已安装的 Microsoft Edge，参数依次为站点网址、产出目录和 `--name` 报告前缀。
+
+```powershell
+& $releasePython "$scripts/check_public_release.py" 'https://scau-wushan-3d-campus.happylarch28.chatgpt.site/' '.\outputs\publication' --name '公开网站'
+```
+
 ## 第六阶段照片版
 
 `?view=photo` 载入 `public/data/photo-campus.json`。旧全校版为 `?view=baseline`，试点为 `?view=pilot`，原 CesiumJS 项目仍位于上级工程。照片版在导览中提供 10 个校园照片机位，三个地标和三个运动场可按名称搜索定位。用户标注落位参数和运动场来源见 `scripts/marked_sites.py`。

@@ -190,3 +190,5 @@ a { color: inherit; }
 .rename-form div { display: flex; justify-content: flex-end; gap: 8px; }
 .rename-form button { border: 1px solid #a0aa9a; background: #f5f7f0; border-radius: 7px; padding: 8px 12px; cursor: pointer; }
 .rename-form button[type="submit"] { background: #295b49; color: white; border-color: #295b49; }
+.map-attribution { position: absolute; right: 10px; bottom: 2px; z-index: 2; font-size: 11px; padding: 2px 5px; background: #f8f8f1ea; border-radius: 4px; }
+.stage:has(.map-attribution) .stage-bottom { bottom: 28px; }
